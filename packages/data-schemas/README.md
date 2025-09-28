@@ -1,6 +1,6 @@
-# LibreChat Data Schemas Package
+# Maistro_v1 Data Schemas Package
 
-This package provides the database schemas, models, types, and methods for LibreChat using Mongoose ODM.
+This package provides the database schemas, models, types, and methods for Maistro_v1 using Mongoose ODM.
 
 ## 📁 Package Structure
 

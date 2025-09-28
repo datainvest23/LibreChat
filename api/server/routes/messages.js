@@ -1,6 +1,6 @@
 const express = require('express');
-const { logger } = require('@librechat/data-schemas');
-const { ContentTypes } = require('librechat-data-provider');
+const { logger } = require('@maistro_v1/data-schemas');
+const { ContentTypes } = require('maistro_v1-data-provider');
 const {
   saveConvo,
   getMessage,

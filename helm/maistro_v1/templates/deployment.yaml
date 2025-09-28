@@ -1,9 +1,9 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: {{ include "librechat.fullname" $ }}
+  name: {{ include "maistro_v1.fullname" $ }}
   labels:
-    {{- include "librechat.labels" . | nindent 4 }}
+    {{- include "maistro_v1.labels" . | nindent 4 }}
 spec:
   replicas: {{ .Values.replicaCount }}
   {{- if .Values.updateStrategy }}
@@ -11,17 +11,17 @@ spec:
   {{- end }}
   selector:
     matchLabels:
-      {{- include "librechat.selectorLabels" . | nindent 6 }}
+      {{- include "maistro_v1.selectorLabels" . | nindent 6 }}
   template:
     metadata:
       annotations:
-        {{ if .Values.librechat.configYamlContent }}checksum/config: {{ include (print $.Template.BasePath "/configmap.yaml") . | sha256sum }}{{ end }}
+        {{ if .Values.maistro_v1.configYamlContent }}checksum/config: {{ include (print $.Template.BasePath "/configmap.yaml") . | sha256sum }}{{ end }}
         checksum/configEnv: {{ include (print $.Template.BasePath "/configmap-env.yaml") . | sha256sum }}
         {{- with .Values.podAnnotations }}
         {{- toYaml . | nindent 8 }}
         {{- end }}
       labels:
-        {{- include "librechat.labels" . | nindent 8 }}
+        {{- include "maistro_v1.labels" . | nindent 8 }}
         {{- with .Values.podLabels }}
         {{- toYaml . | nindent 8 }}
         {{- end }}
@@ -37,11 +37,11 @@ spec:
       imagePullSecrets:
         {{- toYaml . | nindent 8 }}
       {{- end }}
-      serviceAccountName: {{ include "librechat.serviceAccountName" . }}
+      serviceAccountName: {{ include "maistro_v1.serviceAccountName" . }}
       securityContext:
         {{- toYaml .Values.podSecurityContext | nindent 8 }}
       containers:
-        - name: {{ include "librechat.fullname" $ }}
+        - name: {{ include "maistro_v1.fullname" $ }}
           securityContext:
             {{- toYaml .Values.securityContext | nindent 12 }}
           image: "{{ .Values.image.registry }}/{{ .Values.image.repository }}:{{ .Values.image.tag | default .Chart.AppVersion }}"
@@ -59,13 +59,13 @@ spec:
           resources:
             {{- toYaml .Values.resources | nindent 12 }}
           volumeMounts:
-          {{- if or .Values.librechat.configYamlContent .Values.librechat.existingConfigYaml }}
+          {{- if or .Values.maistro_v1.configYamlContent .Values.maistro_v1.existingConfigYaml }}
           - name: config-yaml
-            mountPath: "/app/librechat.yaml"
-            subPath: "librechat.yaml"
+            mountPath: "/app/maistro_v1.yaml"
+            subPath: "maistro_v1.yaml"
             readOnly: true
           {{- end }}
-          {{- if .Values.librechat.imageVolume.enabled }}
+          {{- if .Values.maistro_v1.imageVolume.enabled }}
           - name: image-volume
             mountPath: "/app/client/public/images"
           {{- end }}
@@ -74,26 +74,26 @@ spec:
           {{- end }}
           envFrom:
           - configMapRef:
-              name: {{ include "librechat.fullname" $ }}-configenv
-          {{- if .Values.global.librechat.existingSecretName }}
+              name: {{ include "maistro_v1.fullname" $ }}-configenv
+          {{- if .Values.global.maistro_v1.existingSecretName }}
           - secretRef:
-              name: {{ .Values.global.librechat.existingSecretName }}
+              name: {{ .Values.global.maistro_v1.existingSecretName }}
               optional: true
           {{- end }}
       volumes:
-      {{- if or .Values.librechat.configYamlContent .Values.librechat.existingConfigYaml }}
+      {{- if or .Values.maistro_v1.configYamlContent .Values.maistro_v1.existingConfigYaml }}
       - name: config-yaml
         configMap:
-        {{- if .Values.librechat.existingConfigYaml }}
-          name: {{ .Values.librechat.existingConfigYaml }}
-        {{- else if .Values.librechat.configYamlContent }}
-          name: {{ include "librechat.fullname" $ }}-config
+        {{- if .Values.maistro_v1.existingConfigYaml }}
+          name: {{ .Values.maistro_v1.existingConfigYaml }}
+        {{- else if .Values.maistro_v1.configYamlContent }}
+          name: {{ include "maistro_v1.fullname" $ }}-config
         {{- end }}
       {{- end }}
-      {{- if .Values.librechat.imageVolume.enabled }}
+      {{- if .Values.maistro_v1.imageVolume.enabled }}
       - name: image-volume
         persistentVolumeClaim:
-          claimName: {{ include "librechat.fullname" $ }}-images
+          claimName: {{ include "maistro_v1.fullname" $ }}-images
       {{- end }}
       {{- if .Values.volumes }}
       {{- toYaml .Values.volumes | nindent 6 }}

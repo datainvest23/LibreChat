@@ -1,7 +1,7 @@
 const crypto = require('crypto');
-const { logger } = require('@librechat/data-schemas');
-const { parseConvo } = require('librechat-data-provider');
-const { sendEvent, handleError } = require('@librechat/api');
+const { logger } = require('@maistro_v1/data-schemas');
+const { parseConvo } = require('maistro_v1-data-provider');
+const { sendEvent, handleError } = require('@maistro_v1/api');
 const { saveMessage, getMessages } = require('~/models/Message');
 const { getConvo } = require('~/models/Conversation');
 

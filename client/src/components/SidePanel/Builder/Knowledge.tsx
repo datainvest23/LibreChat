@@ -3,8 +3,8 @@ import {
   mergeFileConfig,
   retrievalMimeTypes,
   fileConfig as defaultFileConfig,
-} from 'librechat-data-provider';
-import type { AssistantsEndpoint, EndpointFileConfig } from 'librechat-data-provider';
+} from 'maistro_v1-data-provider';
+import type { AssistantsEndpoint, EndpointFileConfig } from 'maistro_v1-data-provider';
 import type { ExtendedFile } from '~/common';
 import FileRow from '~/components/Chat/Input/Files/FileRow';
 import { useGetFileConfig } from '~/data-provider';

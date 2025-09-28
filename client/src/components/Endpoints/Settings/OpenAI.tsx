@@ -1,9 +1,9 @@
 import { useMemo } from 'react';
-import { getSettingsKeys } from 'librechat-data-provider';
-import type { SettingDefinition } from 'librechat-data-provider';
+import { getSettingsKeys } from 'maistro_v1-data-provider';
+import type { SettingDefinition } from 'maistro_v1-data-provider';
 import type { TModelSelectProps } from '~/common';
 import { componentMapping } from '~/components/SidePanel/Parameters/components';
-import { presetSettings } from 'librechat-data-provider';
+import { presetSettings } from 'maistro_v1-data-provider';
 
 export default function OpenAISettings({
   conversation,

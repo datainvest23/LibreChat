@@ -1,18 +1,18 @@
 import { useState, useEffect } from 'react';
 import debounce from 'lodash/debounce';
 import { useFormContext } from 'react-hook-form';
-import { Spinner, useToastContext } from '@librechat/client';
+import { Spinner, useToastContext } from '@maistro_v1/client';
 import {
   validateAndParseOpenAPISpec,
   openapiToFunction,
   AuthTypeEnum,
-} from 'librechat-data-provider';
+} from 'maistro_v1-data-provider';
 import type {
   Action,
   FunctionTool,
   ActionMetadata,
   ValidationResult,
-} from 'librechat-data-provider';
+} from 'maistro_v1-data-provider';
 import type { ActionAuthForm } from '~/common';
 import type { Spec } from './ActionsTable';
 import ActionCallback from '~/components/SidePanel/Builder/ActionCallback';

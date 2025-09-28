@@ -1,10 +1,10 @@
-import { InfiniteCollections, QueryKeys } from 'librechat-data-provider';
+import { InfiniteCollections, QueryKeys } from 'maistro_v1-data-provider';
 import type { InfiniteData, QueryClient } from '@tanstack/react-query';
 import type {
   PromptGroupListResponse,
   PromptGroupListData,
   TPromptGroup,
-} from 'librechat-data-provider';
+} from 'maistro_v1-data-provider';
 import {
   addData,
   deleteData,

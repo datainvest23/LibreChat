@@ -1,5 +1,5 @@
 {
-  "name": "LibreChat",
+  "name": "Maistro_v1",
   "version": "v0.8.0-rc4",
   "description": "",
   "workspaces": [
@@ -84,14 +84,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/danny-avila/LibreChat.git"
+    "url": "git+https://github.com/danny-avila/Maistro_v1.git"
   },
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/danny-avila/LibreChat/issues"
+    "url": "https://github.com/danny-avila/Maistro_v1/issues"
   },
-  "homepage": "https://librechat.ai/",
+  "homepage": "https://maistro_v1.ai/",
   "devDependencies": {
     "@axe-core/playwright": "^4.10.1",
     "@eslint/compat": "^1.2.6",

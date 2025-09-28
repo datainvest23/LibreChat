@@ -1,7 +1,7 @@
-import { FileSources } from 'librechat-data-provider';
+import { FileSources } from 'maistro_v1-data-provider';
 import { Readable } from 'stream';
 
-jest.mock('@librechat/data-schemas', () => ({
+jest.mock('@maistro_v1/data-schemas', () => ({
   logger: {
     debug: jest.fn(),
     warn: jest.fn(),

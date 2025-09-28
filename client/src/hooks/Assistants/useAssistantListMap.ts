@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
-import { EModelEndpoint } from 'librechat-data-provider';
-import type { AssistantListResponse, AssistantsEndpoint } from 'librechat-data-provider';
+import { EModelEndpoint } from 'maistro_v1-data-provider';
+import type { AssistantListResponse, AssistantsEndpoint } from 'maistro_v1-data-provider';
 import type { AssistantListItem } from '~/common';
 import { useListAssistantsQuery } from '~/data-provider';
 

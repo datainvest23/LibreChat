@@ -1,6 +1,6 @@
-const { logger } = require('@librechat/data-schemas');
-const { encrypt, decrypt } = require('@librechat/api');
-const { ErrorTypes } = require('librechat-data-provider');
+const { logger } = require('@maistro_v1/data-schemas');
+const { encrypt, decrypt } = require('@maistro_v1/api');
+const { ErrorTypes } = require('maistro_v1-data-provider');
 const { updateUser } = require('~/models');
 const { Key } = require('~/db/models');
 

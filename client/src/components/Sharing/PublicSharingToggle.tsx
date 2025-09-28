@@ -1,8 +1,8 @@
 import React from 'react';
 import { Globe, Shield } from 'lucide-react';
-import { ResourceType } from 'librechat-data-provider';
-import { Switch, InfoHoverCard, ESide, Label } from '@librechat/client';
-import type { AccessRoleIds } from 'librechat-data-provider';
+import { ResourceType } from 'maistro_v1-data-provider';
+import { Switch, InfoHoverCard, ESide, Label } from '@maistro_v1/client';
+import type { AccessRoleIds } from 'maistro_v1-data-provider';
 import AccessRolesPicker from './AccessRolesPicker';
 import { useLocalize } from '~/hooks';
 import { cn } from '~/utils';

@@ -1,4 +1,4 @@
-const { getModelMaxTokens } = require('@librechat/api');
+const { getModelMaxTokens } = require('@maistro_v1/api');
 const BaseClient = require('../BaseClient');
 
 class FakeClient extends BaseClient {

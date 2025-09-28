@@ -8,7 +8,7 @@ import type {
   TAgentsEndpoint,
   TCustomEndpoints,
   TAssistantEndpoint,
-} from 'librechat-data-provider';
+} from 'maistro_v1-data-provider';
 import type { FunctionTool } from './tools';
 
 /**

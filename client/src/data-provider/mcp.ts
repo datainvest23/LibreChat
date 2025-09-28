@@ -1,11 +1,11 @@
 /**
  * Dedicated queries for MCP (Model Context Protocol) tools
- * Decoupled from regular LibreChat tools
+ * Decoupled from regular Maistro_v1 tools
  */
 import { useQuery } from '@tanstack/react-query';
-import { QueryKeys, dataService } from 'librechat-data-provider';
+import { QueryKeys, dataService } from 'maistro_v1-data-provider';
 import type { UseQueryOptions, QueryObserverResult } from '@tanstack/react-query';
-import type { MCPServersResponse } from 'librechat-data-provider';
+import type { MCPServersResponse } from 'maistro_v1-data-provider';
 
 /**
  * Hook for fetching MCP-specific tools

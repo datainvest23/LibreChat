@@ -1,5 +1,5 @@
 const fs = require('fs');
-const { FilePurpose } = require('librechat-data-provider');
+const { FilePurpose } = require('maistro_v1-data-provider');
 const { sleep } = require('~/server/utils');
 const { logger } = require('~/config');
 

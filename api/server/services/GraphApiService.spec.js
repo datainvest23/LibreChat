@@ -1,8 +1,8 @@
 jest.mock('@microsoft/microsoft-graph-client');
 jest.mock('~/strategies/openidStrategy');
 jest.mock('~/cache/getLogStores');
-jest.mock('@librechat/data-schemas', () => ({
-  ...jest.requireActual('@librechat/data-schemas'),
+jest.mock('@maistro_v1/data-schemas', () => ({
+  ...jest.requireActual('@maistro_v1/data-schemas'),
   logger: {
     error: jest.fn(),
     debug: jest.fn(),

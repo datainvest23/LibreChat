@@ -1,8 +1,8 @@
-import { EModelEndpoint, removeNullishValues } from 'librechat-data-provider';
-import type { TCustomConfig, TEndpoint, TTransactionsConfig } from 'librechat-data-provider';
+import { EModelEndpoint, removeNullishValues } from 'maistro_v1-data-provider';
+import type { TCustomConfig, TEndpoint, TTransactionsConfig } from 'maistro_v1-data-provider';
 import type { AppConfig } from '~/types';
 import { isEnabled, normalizeEndpointName } from '~/utils';
-import { logger } from '@librechat/data-schemas';
+import { logger } from '@maistro_v1/data-schemas';
 
 /**
  * Retrieves the balance configuration object

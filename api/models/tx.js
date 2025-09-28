@@ -1,4 +1,4 @@
-const { matchModelName } = require('@librechat/api');
+const { matchModelName } = require('@maistro_v1/api');
 const defaultRate = 6;
 
 /**

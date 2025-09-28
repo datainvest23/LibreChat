@@ -1,7 +1,7 @@
 const express = require('express');
-const { logger } = require('@librechat/data-schemas');
-const { generateCheckAccess } = require('@librechat/api');
-const { PermissionTypes, Permissions } = require('librechat-data-provider');
+const { logger } = require('@maistro_v1/data-schemas');
+const { generateCheckAccess } = require('@maistro_v1/api');
+const { PermissionTypes, Permissions } = require('maistro_v1-data-provider');
 const {
   updateTagsForConversation,
   updateConversationTag,

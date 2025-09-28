@@ -10,8 +10,8 @@ import {
   TableCell,
   TableHeader,
   OGDialogTrigger,
-} from '@librechat/client';
-import type { ConversationTagsResponse, TConversationTag } from 'librechat-data-provider';
+} from '@maistro_v1/client';
+import type { ConversationTagsResponse, TConversationTag } from 'maistro_v1-data-provider';
 import { BookmarkContext, useBookmarkContext } from '~/Providers/BookmarkContext';
 import { BookmarkEditDialog } from '~/components/Bookmarks';
 import BookmarkTableRow from './BookmarkTableRow';

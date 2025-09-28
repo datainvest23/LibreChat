@@ -1,10 +1,10 @@
 const { z } = require('zod');
 const axios = require('axios');
 const { Ollama } = require('ollama');
-const { sleep } = require('@librechat/agents');
-const { logAxiosError } = require('@librechat/api');
-const { logger } = require('@librechat/data-schemas');
-const { Constants } = require('librechat-data-provider');
+const { sleep } = require('@maistro_v1/agents');
+const { logAxiosError } = require('@maistro_v1/api');
+const { logger } = require('@maistro_v1/data-schemas');
+const { Constants } = require('maistro_v1-data-provider');
 const { deriveBaseURL } = require('~/utils');
 
 const ollamaPayloadSchema = z.object({

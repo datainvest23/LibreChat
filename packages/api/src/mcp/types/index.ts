@@ -7,10 +7,10 @@ import {
   WebSocketOptionsSchema,
   StreamableHTTPOptionsSchema,
   Tools,
-} from 'librechat-data-provider';
-import type { SearchResultData, UIResource, TPlugin, TUser } from 'librechat-data-provider';
+} from 'maistro_v1-data-provider';
+import type { SearchResultData, UIResource, TPlugin, TUser } from 'maistro_v1-data-provider';
 import type * as t from '@modelcontextprotocol/sdk/types.js';
-import type { TokenMethods } from '@librechat/data-schemas';
+import type { TokenMethods } from '@maistro_v1/data-schemas';
 import type { FlowStateManager } from '~/flow/manager';
 import type { JsonSchemaType } from '~/types/zod';
 import type { RequestBody } from '~/types/http';

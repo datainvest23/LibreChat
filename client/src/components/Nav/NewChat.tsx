@@ -1,9 +1,9 @@
 import React, { useCallback } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useQueryClient } from '@tanstack/react-query';
-import { QueryKeys, Constants } from 'librechat-data-provider';
-import { TooltipAnchor, NewChatIcon, MobileSidebar, Sidebar, Button } from '@librechat/client';
-import type { TMessage } from 'librechat-data-provider';
+import { QueryKeys, Constants } from 'maistro_v1-data-provider';
+import { TooltipAnchor, NewChatIcon, MobileSidebar, Sidebar, Button } from '@maistro_v1/client';
+import type { TMessage } from 'maistro_v1-data-provider';
 import { useLocalize, useNewConvo } from '~/hooks';
 import store from '~/store';
 

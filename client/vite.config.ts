@@ -53,8 +53,8 @@ export default defineConfig(({ command }) => ({
       },
       includeAssets: [],
       manifest: {
-        name: 'LibreChat',
-        short_name: 'LibreChat',
+        name: 'Maistro_v1',
+        short_name: 'Maistro_v1',
         display: 'standalone',
         background_color: '#000000',
         theme_color: '#009688',

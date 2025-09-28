@@ -1,4 +1,4 @@
-import { StopGeneratingIcon } from '@librechat/client';
+import { StopGeneratingIcon } from '@maistro_v1/client';
 import type { TGenButtonProps } from '~/common';
 import { useLocalize } from '~/hooks';
 import Button from './Button';

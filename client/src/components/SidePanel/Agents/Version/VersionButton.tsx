@@ -1,5 +1,5 @@
 import { History } from 'lucide-react';
-import { Button } from '@librechat/client';
+import { Button } from '@maistro_v1/client';
 import { useLocalize } from '~/hooks';
 import { Panel } from '~/common';
 

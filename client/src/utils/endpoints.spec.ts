@@ -1,5 +1,5 @@
-import { EModelEndpoint } from 'librechat-data-provider';
-import type { TEndpointsConfig, TConfig } from 'librechat-data-provider';
+import { EModelEndpoint } from 'maistro_v1-data-provider';
+import type { TEndpointsConfig, TConfig } from 'maistro_v1-data-provider';
 import {
   getEndpointField,
   getAvailableEndpoints,

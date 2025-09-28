@@ -1,5 +1,5 @@
 import { createContext, useContext } from 'react';
-import type { TConversationTag } from 'librechat-data-provider';
+import type { TConversationTag } from 'maistro_v1-data-provider';
 
 type TBookmarkContext = { bookmarks: TConversationTag[] };
 

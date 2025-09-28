@@ -9,8 +9,8 @@ import {
   PinIcon,
   EditIcon,
   TrashIcon,
-} from '@librechat/client';
-import type { TPreset } from 'librechat-data-provider';
+} from '@maistro_v1/client';
+import type { TPreset } from 'maistro_v1-data-provider';
 import type { FC } from 'react';
 import { getPresetTitle, getEndpointField, getIconKey } from '~/utils';
 import FileUpload from '~/components/Chat/Input/Files/FileUpload';

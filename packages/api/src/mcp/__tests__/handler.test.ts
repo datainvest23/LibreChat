@@ -1,8 +1,8 @@
-import type { MCPOptions } from 'librechat-data-provider';
+import type { MCPOptions } from 'maistro_v1-data-provider';
 import type { AuthorizationServerMetadata } from '@modelcontextprotocol/sdk/shared/auth.js';
 import { MCPOAuthHandler } from '~/mcp/oauth';
 
-jest.mock('@librechat/data-schemas', () => ({
+jest.mock('@maistro_v1/data-schemas', () => ({
   logger: {
     debug: jest.fn(),
     info: jest.fn(),

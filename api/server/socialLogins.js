@@ -1,8 +1,8 @@
 const passport = require('passport');
 const session = require('express-session');
-const { isEnabled } = require('@librechat/api');
-const { logger } = require('@librechat/data-schemas');
-const { CacheKeys } = require('librechat-data-provider');
+const { isEnabled } = require('@maistro_v1/api');
+const { logger } = require('@maistro_v1/data-schemas');
+const { CacheKeys } = require('maistro_v1-data-provider');
 const {
   openIdJwtLogin,
   facebookLogin,

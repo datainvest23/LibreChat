@@ -14,8 +14,8 @@ import {
   DataTable,
   useToastContext,
   useMediaQuery,
-} from '@librechat/client';
-import type { ConversationListParams, TConversation } from 'librechat-data-provider';
+} from '@maistro_v1/client';
+import type { ConversationListParams, TConversation } from 'maistro_v1-data-provider';
 import {
   useArchiveConvoMutation,
   useConversationsInfiniteQuery,

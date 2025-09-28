@@ -1,4 +1,4 @@
-import type { AccessRoleIds } from 'librechat-data-provider';
+import type { AccessRoleIds } from 'maistro_v1-data-provider';
 import type { TranslationKeys } from '~/hooks/useLocalize';
 
 /**

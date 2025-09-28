@@ -1,7 +1,7 @@
 const { getCachedTools, getAppConfig } = require('~/server/services/Config');
 const { getLogStores } = require('~/cache');
 
-jest.mock('@librechat/data-schemas', () => ({
+jest.mock('@maistro_v1/data-schemas', () => ({
   logger: {
     debug: jest.fn(),
     error: jest.fn(),

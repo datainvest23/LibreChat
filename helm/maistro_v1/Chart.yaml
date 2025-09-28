@@ -1,7 +1,7 @@
 apiVersion: v2
-name: librechat
-description: A Helm chart for LibreChat
-icon: https://www.librechat.ai/librechat_alt.svg
+name: maistro_v1
+description: A Helm chart for Maistro_v1
+icon: https://www.maistro_v1.ai/maistro_v1_alt.svg
 
 # A chart can be either an 'application' or a 'library' chart.
 #
@@ -22,10 +22,10 @@ version: 1.9.1
 # follow Semantic Versioning. They should reflect the version the application is using.
 # It is recommended to use it with quotes.
 
-# renovate: image=ghcr.io/danny-avila/librechat
+# renovate: image=ghcr.io/danny-avila/maistro_v1
 appVersion: "v0.8.0-rc4"
 
-home: https://www.librechat.ai
+home: https://www.maistro_v1.ai
 
 dependencies:
   - name: mongodb
@@ -36,7 +36,7 @@ dependencies:
     version: "0.11.0"
     condition: meilisearch.enabled
     repository: "https://meilisearch.github.io/meilisearch-kubernetes"
-  - name: librechat-rag-api
+  - name: maistro_v1-rag-api
     version: "0.5.2"
-    condition: librechat-rag-api.enabled
-    repository: file://../librechat-rag-api
+    condition: maistro_v1-rag-api.enabled
+    repository: file://../maistro_v1-rag-api

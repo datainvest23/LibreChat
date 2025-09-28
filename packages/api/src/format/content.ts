@@ -1,4 +1,4 @@
-import { ContentTypes } from 'librechat-data-provider';
+import { ContentTypes } from 'maistro_v1-data-provider';
 import type { BaseMessage } from '@langchain/core/messages';
 
 /**

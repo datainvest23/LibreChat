@@ -1,13 +1,13 @@
 import { useCallback, useState, useMemo, useRef, useEffect } from 'react';
-import { useToastContext } from '@librechat/client';
+import { useToastContext } from '@maistro_v1/client';
 import { useQueryClient } from '@tanstack/react-query';
-import { Constants, QueryKeys } from 'librechat-data-provider';
+import { Constants, QueryKeys } from 'maistro_v1-data-provider';
 import {
   useCancelMCPOAuthMutation,
   useUpdateUserPluginsMutation,
   useReinitializeMCPServerMutation,
-} from 'librechat-data-provider/react-query';
-import type { TUpdateUserPlugins, TPlugin, MCPServersResponse } from 'librechat-data-provider';
+} from 'maistro_v1-data-provider/react-query';
+import type { TUpdateUserPlugins, TPlugin, MCPServersResponse } from 'maistro_v1-data-provider';
 import type { ConfigFieldDetail } from '~/common';
 import { useLocalize, useMCPSelect, useMCPConnectionStatus } from '~/hooks';
 import { useGetStartupConfig } from '~/data-provider';

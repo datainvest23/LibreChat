@@ -1,5 +1,5 @@
 import { QueryClient, InfiniteData } from '@tanstack/react-query';
-import type { TConversation } from 'librechat-data-provider';
+import type { TConversation } from 'maistro_v1-data-provider';
 import {
   dateKeys,
   storeEndpointSettings,

@@ -1,5 +1,5 @@
-const { agentsConfigSetup } = require('@librechat/api');
-const { EModelEndpoint } = require('librechat-data-provider');
+const { agentsConfigSetup } = require('@maistro_v1/api');
+const { EModelEndpoint } = require('maistro_v1-data-provider');
 const { azureAssistantsDefaults, assistantsConfigSetup } = require('./assistants');
 const { azureConfigSetup } = require('./azureOpenAI');
 const { checkAzureVariables } = require('./checks');

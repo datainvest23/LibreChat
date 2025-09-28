@@ -1,4 +1,4 @@
-import { PermissionTypes, Permissions } from 'librechat-data-provider';
+import { PermissionTypes, Permissions } from 'maistro_v1-data-provider';
 import useHasAccess from './Roles/useHasAccess';
 
 export default function usePersonalizationAccess() {

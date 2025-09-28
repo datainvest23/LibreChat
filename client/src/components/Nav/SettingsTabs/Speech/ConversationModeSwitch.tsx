@@ -1,4 +1,4 @@
-import { Switch } from '@librechat/client';
+import { Switch } from '@maistro_v1/client';
 import { useRecoilState, useRecoilValue } from 'recoil';
 import { useLocalize } from '~/hooks';
 import store from '~/store';

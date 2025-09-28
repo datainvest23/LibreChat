@@ -11,8 +11,8 @@ import {
 import { debounce } from 'lodash';
 import { useRecoilState } from 'recoil';
 import { useNavigate } from 'react-router-dom';
-import { setTokenHeader, SystemRoles } from 'librechat-data-provider';
-import type * as t from 'librechat-data-provider';
+import { setTokenHeader, SystemRoles } from 'maistro_v1-data-provider';
+import type * as t from 'maistro_v1-data-provider';
 import {
   useGetRole,
   useGetUserQuery,

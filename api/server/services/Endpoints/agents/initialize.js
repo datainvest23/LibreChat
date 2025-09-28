@@ -1,12 +1,12 @@
-const { logger } = require('@librechat/data-schemas');
-const { createContentAggregator } = require('@librechat/agents');
-const { validateAgentModel, getCustomEndpointConfig } = require('@librechat/api');
+const { logger } = require('@maistro_v1/data-schemas');
+const { createContentAggregator } = require('@maistro_v1/agents');
+const { validateAgentModel, getCustomEndpointConfig } = require('@maistro_v1/api');
 const {
   Constants,
   EModelEndpoint,
   isAgentsEndpoint,
   getResponseSender,
-} = require('librechat-data-provider');
+} = require('maistro_v1-data-provider');
 const {
   createToolEndCallback,
   getDefaultHandlers,

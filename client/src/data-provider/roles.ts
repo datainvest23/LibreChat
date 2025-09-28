@@ -6,13 +6,13 @@ import {
   memoryPermissionsSchema,
   marketplacePermissionsSchema,
   peoplePickerPermissionsSchema,
-} from 'librechat-data-provider';
+} from 'maistro_v1-data-provider';
 import type {
   UseQueryOptions,
   UseMutationResult,
   QueryObserverResult,
 } from '@tanstack/react-query';
-import type * as t from 'librechat-data-provider';
+import type * as t from 'maistro_v1-data-provider';
 
 export const useGetRole = (
   roleName: string,

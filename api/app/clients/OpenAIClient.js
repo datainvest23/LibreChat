@@ -1,6 +1,6 @@
 const { OllamaClient } = require('./OllamaClient');
 const { HttpsProxyAgent } = require('https-proxy-agent');
-const { SplitStreamHandler, CustomOpenAIClient: OpenAI } = require('@librechat/agents');
+const { SplitStreamHandler, CustomOpenAIClient: OpenAI } = require('@maistro_v1/agents');
 const {
   isEnabled,
   Tokenizer,
@@ -11,7 +11,7 @@ const {
   genAzureChatCompletion,
   getModelMaxOutputTokens,
   createStreamEventHandlers,
-} = require('@librechat/api');
+} = require('@maistro_v1/api');
 const {
   Constants,
   ImageDetail,
@@ -25,7 +25,7 @@ const {
   getResponseSender,
   validateVisionModel,
   mapModelToAzureConfig,
-} = require('librechat-data-provider');
+} = require('maistro_v1-data-provider');
 const {
   truncateText,
   formatMessage,
@@ -641,8 +641,8 @@ class OpenAIClient extends BaseClient {
       configOptions.basePath = 'https://openrouter.ai/api/v1';
       configOptions.baseOptions = {
         headers: {
-          'HTTP-Referer': 'https://librechat.ai',
-          'X-Title': 'LibreChat',
+          'HTTP-Referer': 'https://maistro_v1.ai',
+          'X-Title': 'Maistro_v1',
         },
       };
     }
@@ -1137,8 +1137,8 @@ ${convo}
 
       if (this.useOpenRouter) {
         opts.defaultHeaders = {
-          'HTTP-Referer': 'https://librechat.ai',
-          'X-Title': 'LibreChat',
+          'HTTP-Referer': 'https://maistro_v1.ai',
+          'X-Title': 'Maistro_v1',
         };
       }
 

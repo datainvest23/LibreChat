@@ -1,5 +1,5 @@
-import { Capabilities, EModelEndpoint } from 'librechat-data-provider';
-import type { Assistant, AssistantsEndpoint } from 'librechat-data-provider';
+import { Capabilities, EModelEndpoint } from 'maistro_v1-data-provider';
+import type { Assistant, AssistantsEndpoint } from 'maistro_v1-data-provider';
 import type { Option, ExtendedFile } from './types';
 
 export type ActionsEndpoint = AssistantsEndpoint | EModelEndpoint.agents;

@@ -1,7 +1,7 @@
 import { useMemo, useCallback } from 'react';
-import { OptionTypes } from 'librechat-data-provider';
-import type { DynamicSettingProps } from 'librechat-data-provider';
-import { Label, Slider, HoverCard, Input, InputNumber, HoverCardTrigger } from '@librechat/client';
+import { OptionTypes } from 'maistro_v1-data-provider';
+import type { DynamicSettingProps } from 'maistro_v1-data-provider';
+import { Label, Slider, HoverCard, Input, InputNumber, HoverCardTrigger } from '@maistro_v1/client';
 import { useLocalize, useDebouncedInput, useParameterEffects, TranslationKeys } from '~/hooks';
 import { cn, defaultTextProps, optionText } from '~/utils';
 import { ESide, defaultDebouncedDelay } from '~/common';

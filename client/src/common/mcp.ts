@@ -2,7 +2,7 @@ import {
   AuthorizationTypeEnum,
   AuthTypeEnum,
   TokenExchangeMethodEnum,
-} from 'librechat-data-provider';
+} from 'maistro_v1-data-provider';
 import { MCPForm } from '~/common/types';
 
 export const defaultMCPFormValues: MCPForm = {

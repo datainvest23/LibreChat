@@ -1,21 +1,21 @@
-const { Tools } = require('librechat-data-provider');
+const { Tools } = require('maistro_v1-data-provider');
 
 // Mock all dependencies before requiring the module
 jest.mock('nanoid', () => ({
   nanoid: jest.fn(() => 'mock-id'),
 }));
 
-jest.mock('@librechat/api', () => ({
+jest.mock('@maistro_v1/api', () => ({
   sendEvent: jest.fn(),
 }));
 
-jest.mock('@librechat/data-schemas', () => ({
+jest.mock('@maistro_v1/data-schemas', () => ({
   logger: {
     error: jest.fn(),
   },
 }));
 
-jest.mock('@librechat/agents', () => ({
+jest.mock('@maistro_v1/agents', () => ({
   EnvVar: { CODE_API_KEY: 'CODE_API_KEY' },
   Providers: { GOOGLE: 'google' },
   GraphEvents: {},
@@ -49,7 +49,7 @@ describe('createToolEndCallback', () => {
     jest.clearAllMocks();
 
     // Get the mocked logger
-    logger = require('@librechat/data-schemas').logger;
+    logger = require('@maistro_v1/data-schemas').logger;
 
     // Now require the module after all mocks are set up
     const callbacks = require('../callbacks');

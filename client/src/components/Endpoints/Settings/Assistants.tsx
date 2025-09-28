@@ -1,7 +1,7 @@
 import { useState, useMemo, useEffect } from 'react';
 import TextareaAutosize from 'react-textarea-autosize';
-import { Label, HoverCard, SelectDropDown, HoverCardTrigger } from '@librechat/client';
-import type { Assistant, TPreset } from 'librechat-data-provider';
+import { Label, HoverCard, SelectDropDown, HoverCardTrigger } from '@maistro_v1/client';
+import type { Assistant, TPreset } from 'maistro_v1-data-provider';
 import type { TModelSelectProps, Option } from '~/common';
 import {
   cn,

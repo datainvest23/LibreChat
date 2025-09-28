@@ -5,7 +5,7 @@ import { loadServiceKey } from './key';
 
 jest.mock('fs');
 jest.mock('axios');
-jest.mock('@librechat/data-schemas', () => ({
+jest.mock('@maistro_v1/data-schemas', () => ({
   logger: {
     error: jest.fn(),
   },

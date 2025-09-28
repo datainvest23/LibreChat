@@ -1,14 +1,14 @@
-# LibreChat Localization Guide
+# Maistro_v1 Localization Guide
 
-This guide explains how to add new languages to LibreChat's localization system.
+This guide explains how to add new languages to Maistro_v1's localization system.
 
 ## Adding a New Language
 
-To add a new language to LibreChat, follow these steps:
+To add a new language to Maistro_v1, follow these steps:
 
 ### 1. Add the Language to Locize Project
 
-- Navigate to the [LibreChat locize project](https://www.locize.app/cat/62uyy7c9), 
+- Navigate to the [Maistro_v1 locize project](https://www.locize.app/cat/62uyy7c9),
 - Click the "ADD LANGUAGE" button, typically found within the "..." menu of the "Start to translate" card on the project overview page.
 
 ### 2. Update the Language Selector Component
@@ -108,7 +108,7 @@ fallbackLng: {
 
 After adding a new language:
 
-1. The empty translation file will be populated through LibreChat's automated translation platform
+1. The empty translation file will be populated through Maistro_v1's automated translation platform
 2. Only the English (`en`) translation file should be manually updated
 3. Other language translations are managed externally
 

@@ -1,4 +1,4 @@
-import type { TMessage } from 'librechat-data-provider';
+import type { TMessage } from 'maistro_v1-data-provider';
 
 export default function resetConvo(messages: TMessage[], sender: string) {
   if (messages.length === 0) {

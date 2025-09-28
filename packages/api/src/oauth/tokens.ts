@@ -1,7 +1,7 @@
 import axios from 'axios';
-import { logger } from '@librechat/data-schemas';
-import { TokenExchangeMethodEnum } from 'librechat-data-provider';
-import type { TokenMethods } from '@librechat/data-schemas';
+import { logger } from '@maistro_v1/data-schemas';
+import { TokenExchangeMethodEnum } from 'maistro_v1-data-provider';
+import type { TokenMethods } from '@maistro_v1/data-schemas';
 import type { AxiosError } from 'axios';
 import { encryptV2, decryptV2 } from '~/crypto';
 import { logAxiosError } from '~/utils';

@@ -1,7 +1,7 @@
 const OpenAI = require('openai');
 const { ProxyAgent } = require('undici');
-const { constructAzureURL, isUserProvided, resolveHeaders } = require('@librechat/api');
-const { ErrorTypes, EModelEndpoint, mapModelToAzureConfig } = require('librechat-data-provider');
+const { constructAzureURL, isUserProvided, resolveHeaders } = require('@maistro_v1/api');
+const { ErrorTypes, EModelEndpoint, mapModelToAzureConfig } = require('maistro_v1-data-provider');
 const {
   checkUserKeyExpiry,
   getUserKeyValues,

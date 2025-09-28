@@ -1,4 +1,4 @@
-import { TPlugin } from 'librechat-data-provider';
+import { TPlugin } from 'maistro_v1-data-provider';
 import { XCircle, DownloadCloud } from 'lucide-react';
 import { useLocalize } from '~/hooks';
 

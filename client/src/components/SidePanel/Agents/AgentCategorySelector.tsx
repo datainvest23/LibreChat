@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ControlCombobox } from '@librechat/client';
+import { ControlCombobox } from '@maistro_v1/client';
 import {
   useWatch,
   FieldPath,

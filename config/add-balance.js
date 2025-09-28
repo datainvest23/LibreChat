@@ -1,7 +1,7 @@
 const path = require('path');
 const mongoose = require('mongoose');
-const { isEnabled, getBalanceConfig } = require('@librechat/api');
-const { User } = require('@librechat/data-schemas').createModels(mongoose);
+const { isEnabled, getBalanceConfig } = require('@maistro_v1/api');
+const { User } = require('@maistro_v1/data-schemas').createModels(mongoose);
 require('module-alias')({ base: path.resolve(__dirname, '..', 'api') });
 const { createTransaction } = require('~/models/Transaction');
 const { getAppConfig } = require('~/server/services/Config');

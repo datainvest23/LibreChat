@@ -6,8 +6,8 @@ const {
   defaultRetrievalModels,
   defaultAssistantsVersion,
   defaultAgentCapabilities,
-} = require('librechat-data-provider');
-const { sendEvent } = require('@librechat/api');
+} = require('maistro_v1-data-provider');
+const { sendEvent } = require('@maistro_v1/api');
 const partialRight = require('lodash/partialRight');
 
 /** Helper function to escape special characters in regex

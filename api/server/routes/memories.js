@@ -1,6 +1,6 @@
 const express = require('express');
-const { Tokenizer, generateCheckAccess } = require('@librechat/api');
-const { PermissionTypes, Permissions } = require('librechat-data-provider');
+const { Tokenizer, generateCheckAccess } = require('@maistro_v1/api');
+const { PermissionTypes, Permissions } = require('maistro_v1-data-provider');
 const {
   getAllUserMemories,
   toggleUserMemories,

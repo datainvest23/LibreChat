@@ -1,5 +1,5 @@
-const { isUserProvided } = require('@librechat/api');
-const { EModelEndpoint } = require('librechat-data-provider');
+const { isUserProvided } = require('@maistro_v1/api');
+const { EModelEndpoint } = require('maistro_v1-data-provider');
 const { generateConfig } = require('~/server/utils/handleText');
 
 const {

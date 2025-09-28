@@ -1,8 +1,8 @@
 import { z } from 'zod';
-import { openAISchema, EModelEndpoint } from 'librechat-data-provider';
-import type { TEndpointOption, TAzureConfig, TEndpoint, TConfig } from 'librechat-data-provider';
+import { openAISchema, EModelEndpoint } from 'maistro_v1-data-provider';
+import type { TEndpointOption, TAzureConfig, TEndpoint, TConfig } from 'maistro_v1-data-provider';
 import type { BindToolsInput } from '@langchain/core/language_models/chat_models';
-import type { OpenAIClientOptions, Providers } from '@librechat/agents';
+import type { OpenAIClientOptions, Providers } from '@maistro_v1/agents';
 import type { AzureOptions } from './azure';
 import type { AppConfig } from './config';
 

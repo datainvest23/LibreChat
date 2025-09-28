@@ -1,5 +1,5 @@
-import { FileSources } from 'librechat-data-provider';
-import type { TFile } from 'librechat-data-provider';
+import { FileSources } from 'maistro_v1-data-provider';
+import type { TFile } from 'maistro_v1-data-provider';
 
 export const files: TFile[] = [
   {

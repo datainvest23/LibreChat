@@ -1,5 +1,5 @@
 const rateLimit = require('express-rate-limit');
-const { ViolationTypes } = require('librechat-data-provider');
+const { ViolationTypes } = require('maistro_v1-data-provider');
 const logViolation = require('~/cache/logViolation');
 const { limiterCache } = require('~/cache/cacheFactory');
 

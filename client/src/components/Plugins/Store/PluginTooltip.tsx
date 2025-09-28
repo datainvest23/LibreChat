@@ -1,4 +1,4 @@
-import { HoverCardPortal, HoverCardContent } from '@librechat/client';
+import { HoverCardPortal, HoverCardContent } from '@maistro_v1/client';
 import './styles.module.css';
 
 type TPluginTooltipProps = {

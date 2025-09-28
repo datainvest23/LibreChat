@@ -1,5 +1,5 @@
 // --- Mocks ---
-jest.mock('@librechat/data-schemas', () => ({
+jest.mock('@maistro_v1/data-schemas', () => ({
   logger: {
     info: jest.fn(),
     warn: jest.fn(),
@@ -8,7 +8,7 @@ jest.mock('@librechat/data-schemas', () => ({
   },
 }));
 
-jest.mock('@librechat/api', () => ({
+jest.mock('@maistro_v1/api', () => ({
   // isEnabled used for TLS flags
   isEnabled: jest.fn(() => false),
   getBalanceConfig: jest.fn(() => ({ enabled: false })),
@@ -38,7 +38,7 @@ jest.mock('passport-ldapauth', () => {
   });
 });
 
-const { ErrorTypes } = require('librechat-data-provider');
+const { ErrorTypes } = require('maistro_v1-data-provider');
 const { findUser, createUser, updateUser, countUsers } = require('~/models');
 const { isEmailDomainAllowed } = require('~/server/services/domains');
 

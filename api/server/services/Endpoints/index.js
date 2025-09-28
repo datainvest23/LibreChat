@@ -1,6 +1,6 @@
-const { Providers } = require('@librechat/agents');
-const { EModelEndpoint } = require('librechat-data-provider');
-const { getCustomEndpointConfig } = require('@librechat/api');
+const { Providers } = require('@maistro_v1/agents');
+const { EModelEndpoint } = require('maistro_v1-data-provider');
+const { getCustomEndpointConfig } = require('@maistro_v1/api');
 const initAnthropic = require('~/server/services/Endpoints/anthropic/initialize');
 const getBedrockOptions = require('~/server/services/Endpoints/bedrock/options');
 const initOpenAI = require('~/server/services/Endpoints/openAI/initialize');

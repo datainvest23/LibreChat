@@ -1,8 +1,8 @@
 const fs = require('fs');
 const LdapStrategy = require('passport-ldapauth');
-const { logger } = require('@librechat/data-schemas');
-const { isEnabled, getBalanceConfig } = require('@librechat/api');
-const { SystemRoles, ErrorTypes } = require('librechat-data-provider');
+const { logger } = require('@maistro_v1/data-schemas');
+const { isEnabled, getBalanceConfig } = require('@maistro_v1/api');
+const { SystemRoles, ErrorTypes } = require('maistro_v1-data-provider');
 const { createUser, findUser, updateUser, countUsers } = require('~/models');
 const { isEmailDomainAllowed } = require('~/server/services/domains');
 const { getAppConfig } = require('~/server/services/Config');

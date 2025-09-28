@@ -1,7 +1,7 @@
 const crypto = require('crypto');
 const fetch = require('node-fetch');
-const { logger } = require('@librechat/data-schemas');
-const { getBalanceConfig } = require('@librechat/api');
+const { logger } = require('@maistro_v1/data-schemas');
+const { getBalanceConfig } = require('@maistro_v1/api');
 const {
   supportsBalanceCheck,
   isAgentsEndpoint,
@@ -11,7 +11,7 @@ const {
   excludedKeys,
   ErrorTypes,
   Constants,
-} = require('librechat-data-provider');
+} = require('maistro_v1-data-provider');
 const { getMessages, saveMessage, updateMessage, saveConvo, getConvo } = require('~/models');
 const { checkBalance } = require('~/models/balanceMethods');
 const { truncateToolCallOutputs } = require('./prompts');
@@ -60,7 +60,7 @@ class BaseClient {
     this.fetchedConvo;
     /** @type {TMessage[]} */
     this.currentMessages = [];
-    /** @type {import('librechat-data-provider').VisionModes | undefined} */
+    /** @type {import('maistro_v1-data-provider').VisionModes | undefined} */
     this.visionMode;
   }
 

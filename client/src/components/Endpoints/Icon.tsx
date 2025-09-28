@@ -1,6 +1,6 @@
 import React, { memo, useState } from 'react';
-import { UserIcon, useAvatar } from '@librechat/client';
-import type { TUser } from 'librechat-data-provider';
+import { UserIcon, useAvatar } from '@maistro_v1/client';
+import type { TUser } from 'maistro_v1-data-provider';
 import type { IconProps } from '~/common';
 import MessageEndpointIcon from './MessageEndpointIcon';
 import { useAuthContext } from '~/hooks/AuthContext';

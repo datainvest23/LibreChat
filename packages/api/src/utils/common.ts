@@ -1,5 +1,5 @@
-import { Providers } from '@librechat/agents';
-import { AuthType } from 'librechat-data-provider';
+import { Providers } from '@maistro_v1/agents';
+import { AuthType } from 'maistro_v1-data-provider';
 
 /**
  * Checks if the given value is truthy by being either the boolean `true` or a string

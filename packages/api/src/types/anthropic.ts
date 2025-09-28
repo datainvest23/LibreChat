@@ -1,7 +1,7 @@
 import { z } from 'zod';
 import { Dispatcher } from 'undici';
-import { anthropicSchema } from 'librechat-data-provider';
-import type { AnthropicClientOptions } from '@librechat/agents';
+import { anthropicSchema } from 'maistro_v1-data-provider';
+import type { AnthropicClientOptions } from '@maistro_v1/agents';
 import type { LLMConfigResult } from './openai';
 
 export type AnthropicParameters = z.infer<typeof anthropicSchema>;

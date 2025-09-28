@@ -1531,7 +1531,7 @@ export enum TTSProviders {
 export enum Constants {
   /** Key for the app's version. */
   VERSION = 'v0.8.0-rc4',
-  /** Key for the Custom Config's version (librechat.yaml). */
+  /** Key for the Custom Config's version (maistro_v1.yaml). */
   CONFIG_VERSION = '1.2.9',
   /** Standard value for the first message's `parentMessageId` value, to indicate no parent exists. */
   NO_PARENT = '00000000-0000-0000-0000-000000000000',

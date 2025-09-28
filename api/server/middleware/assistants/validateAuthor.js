@@ -1,4 +1,4 @@
-const { SystemRoles } = require('librechat-data-provider');
+const { SystemRoles } = require('maistro_v1-data-provider');
 const { getAssistant } = require('~/models/Assistant');
 
 /**

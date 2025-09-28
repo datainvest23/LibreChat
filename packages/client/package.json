@@ -1,7 +1,7 @@
 {
-  "name": "@librechat/client",
+  "name": "@maistro_v1/client",
   "version": "0.3.0",
-  "description": "React components for LibreChat",
+  "description": "React components for Maistro_v1",
   "main": "dist/index.js",
   "module": "dist/index.es.js",
   "types": "dist/types/index.d.ts",

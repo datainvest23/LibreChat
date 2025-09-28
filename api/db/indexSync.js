@@ -1,8 +1,8 @@
 const mongoose = require('mongoose');
 const { MeiliSearch } = require('meilisearch');
-const { logger } = require('@librechat/data-schemas');
-const { CacheKeys } = require('librechat-data-provider');
-const { isEnabled, FlowStateManager } = require('@librechat/api');
+const { logger } = require('@maistro_v1/data-schemas');
+const { CacheKeys } = require('maistro_v1-data-provider');
+const { isEnabled, FlowStateManager } = require('@maistro_v1/api');
 const { getLogStores } = require('~/cache');
 
 const Conversation = mongoose.models.Conversation;

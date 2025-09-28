@@ -1,6 +1,6 @@
 const axios = require('axios');
-const { logger } = require('@librechat/data-schemas');
-const { logAxiosError, processTextWithTokenLimit } = require('@librechat/api');
+const { logger } = require('@maistro_v1/data-schemas');
+const { logAxiosError, processTextWithTokenLimit } = require('@maistro_v1/api');
 const {
   FileSources,
   VisionModes,
@@ -8,7 +8,7 @@ const {
   ContentTypes,
   EModelEndpoint,
   mergeFileConfig,
-} = require('librechat-data-provider');
+} = require('maistro_v1-data-provider');
 const { getStrategyFunctions } = require('~/server/services/Files/strategies');
 const countTokens = require('~/server/utils/countTokens');
 

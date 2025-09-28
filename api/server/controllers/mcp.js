@@ -1,9 +1,9 @@
 /**
  * MCP Tools Controller
- * Handles MCP-specific tool endpoints, decoupled from regular LibreChat tools
+ * Handles MCP-specific tool endpoints, decoupled from regular Maistro_v1 tools
  */
-const { logger } = require('@librechat/data-schemas');
-const { Constants } = require('librechat-data-provider');
+const { logger } = require('@maistro_v1/data-schemas');
+const { Constants } = require('maistro_v1-data-provider');
 const {
   cacheMCPServerTools,
   getMCPServerTools,

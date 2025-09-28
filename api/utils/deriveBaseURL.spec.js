@@ -1,7 +1,7 @@
 const axios = require('axios');
 const deriveBaseURL = require('./deriveBaseURL');
-jest.mock('@librechat/api', () => {
-  const originalUtils = jest.requireActual('@librechat/api');
+jest.mock('@maistro_v1/api', () => {
+  const originalUtils = jest.requireActual('@maistro_v1/api');
   return {
     ...originalUtils,
     processModelData: jest.fn((...args) => {

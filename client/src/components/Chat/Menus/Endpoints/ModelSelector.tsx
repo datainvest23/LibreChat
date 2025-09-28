@@ -12,7 +12,7 @@ function ModelSelectorContent() {
   const localize = useLocalize();
 
   const {
-    // LibreChat
+    // Maistro_v1
     agentsMap,
     modelSpecs,
     mappedEndpoints,

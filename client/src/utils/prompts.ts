@@ -1,5 +1,5 @@
-import { specialVariables } from 'librechat-data-provider';
-import type { TPromptGroup } from 'librechat-data-provider';
+import { specialVariables } from 'maistro_v1-data-provider';
+import type { TPromptGroup } from 'maistro_v1-data-provider';
 
 /**
  * Detects the presence of variables in the given text, excluding those found in `specialVariables`.

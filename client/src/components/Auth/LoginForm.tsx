@@ -1,8 +1,8 @@
 import React, { useState, useEffect, useContext } from 'react';
 import { useForm } from 'react-hook-form';
 import { Turnstile } from '@marsidev/react-turnstile';
-import { ThemeContext, Spinner, Button, isDark } from '@librechat/client';
-import type { TLoginUser, TStartupConfig } from 'librechat-data-provider';
+import { ThemeContext, Spinner, Button, isDark } from '@maistro_v1/client';
+import type { TLoginUser, TStartupConfig } from 'maistro_v1-data-provider';
 import type { TAuthContext } from '~/common';
 import { useResendVerificationEmail, useGetStartupConfig } from '~/data-provider';
 import { useLocalize } from '~/hooks';

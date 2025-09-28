@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { GearIcon, MCPIcon } from '@librechat/client';
-import type { MCP } from 'librechat-data-provider';
+import { GearIcon, MCPIcon } from '@maistro_v1/client';
+import type { MCP } from 'maistro_v1-data-provider';
 import { cn } from '~/utils';
 
 type MCPProps = {

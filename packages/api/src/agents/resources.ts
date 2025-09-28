@@ -1,8 +1,8 @@
-import { logger } from '@librechat/data-schemas';
-import { EModelEndpoint, EToolResources, AgentCapabilities } from 'librechat-data-provider';
-import type { AgentToolResources, TFile, AgentBaseResource } from 'librechat-data-provider';
+import { logger } from '@maistro_v1/data-schemas';
+import { EModelEndpoint, EToolResources, AgentCapabilities } from 'maistro_v1-data-provider';
+import type { AgentToolResources, TFile, AgentBaseResource } from 'maistro_v1-data-provider';
 import type { FilterQuery, QueryOptions, ProjectionType } from 'mongoose';
-import type { IMongoFile, IUser } from '@librechat/data-schemas';
+import type { IMongoFile, IUser } from '@maistro_v1/data-schemas';
 import type { Request as ServerRequest } from 'express';
 import type { AppConfig } from '~/types/';
 

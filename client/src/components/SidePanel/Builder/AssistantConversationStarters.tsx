@@ -1,8 +1,8 @@
 import React, { useRef, useState } from 'react';
 import { Plus, X } from 'lucide-react';
-import { TooltipAnchor } from '@librechat/client';
+import { TooltipAnchor } from '@maistro_v1/client';
 import { Transition } from 'react-transition-group';
-import { Constants } from 'librechat-data-provider';
+import { Constants } from 'maistro_v1-data-provider';
 import { useLocalize } from '~/hooks';
 
 interface AssistantConversationStartersProps {

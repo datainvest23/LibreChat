@@ -1,10 +1,10 @@
-import { librechat } from 'librechat-data-provider';
-import type { DynamicSettingProps } from 'librechat-data-provider';
+import { maistro_v1 } from 'maistro_v1-data-provider';
+import type { DynamicSettingProps } from 'maistro_v1-data-provider';
 
-type LibreChatKeys = keyof typeof librechat;
+type Maistro_v1Keys = keyof typeof maistro_v1;
 
-type LibreChatParams = {
-  modelOptions: Omit<NonNullable<DynamicSettingProps['conversation']>, LibreChatKeys>;
+type Maistro_v1Params = {
+  modelOptions: Omit<NonNullable<DynamicSettingProps['conversation']>, Maistro_v1Keys>;
   resendFiles: boolean;
   promptPrefix?: string | null;
   maxContextTokens?: number;
@@ -13,16 +13,16 @@ type LibreChatParams = {
 };
 
 /**
- * Separates LibreChat-specific parameters from model options
+ * Separates Maistro_v1-specific parameters from model options
  * @param options - The combined options object
  */
-export function extractLibreChatParams(
+export function extractMaistro_v1Params(
   options?: DynamicSettingProps['conversation'],
-): LibreChatParams {
+): Maistro_v1Params {
   if (!options) {
     return {
-      modelOptions: {} as Omit<NonNullable<DynamicSettingProps['conversation']>, LibreChatKeys>,
-      resendFiles: librechat.resendFiles.default as boolean,
+      modelOptions: {} as Omit<NonNullable<DynamicSettingProps['conversation']>, Maistro_v1Keys>,
+      resendFiles: maistro_v1.resendFiles.default as boolean,
     };
   }
 
@@ -30,7 +30,7 @@ export function extractLibreChatParams(
 
   const resendFiles =
     (delete modelOptions.resendFiles, options.resendFiles) ??
-    (librechat.resendFiles.default as boolean);
+    (maistro_v1.resendFiles.default as boolean);
   const promptPrefix = (delete modelOptions.promptPrefix, options.promptPrefix);
   const maxContextTokens = (delete modelOptions.maxContextTokens, options.maxContextTokens);
   const fileTokenLimit = (delete modelOptions.fileTokenLimit, options.fileTokenLimit);
@@ -39,7 +39,7 @@ export function extractLibreChatParams(
   return {
     modelOptions: modelOptions as Omit<
       NonNullable<DynamicSettingProps['conversation']>,
-      LibreChatKeys
+      Maistro_v1Keys
     >,
     maxContextTokens,
     fileTokenLimit,

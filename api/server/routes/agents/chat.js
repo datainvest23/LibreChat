@@ -1,6 +1,6 @@
 const express = require('express');
-const { generateCheckAccess, skipAgentCheck } = require('@librechat/api');
-const { PermissionTypes, Permissions, PermissionBits } = require('librechat-data-provider');
+const { generateCheckAccess, skipAgentCheck } = require('@maistro_v1/api');
+const { PermissionTypes, Permissions, PermissionBits } = require('maistro_v1-data-provider');
 const {
   setHeaders,
   moderateText,

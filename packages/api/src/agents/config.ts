@@ -1,8 +1,8 @@
-import { EModelEndpoint, agentsEndpointSchema } from 'librechat-data-provider';
-import type { TCustomConfig, TAgentsEndpoint } from 'librechat-data-provider';
+import { EModelEndpoint, agentsEndpointSchema } from 'maistro_v1-data-provider';
+import type { TCustomConfig, TAgentsEndpoint } from 'maistro_v1-data-provider';
 
 /**
- * Sets up the Agents configuration from the config (`librechat.yaml`) file.
+ * Sets up the Agents configuration from the config (`maistro_v1.yaml`) file.
  * If no agents config is defined, uses the provided defaults or parses empty object.
  *
  * @param config - The loaded custom configuration.

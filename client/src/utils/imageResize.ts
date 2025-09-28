@@ -1,5 +1,5 @@
 /**
- * Client-side image resizing utility for LibreChat
+ * Client-side image resizing utility for Maistro_v1
  * Resizes images to prevent backend upload errors while maintaining quality
  */
 

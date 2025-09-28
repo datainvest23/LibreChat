@@ -1,5 +1,5 @@
-import { EModelEndpoint, AuthType } from 'librechat-data-provider';
-import type { TModelSpec } from 'librechat-data-provider';
+import { EModelEndpoint, AuthType } from 'maistro_v1-data-provider';
+import type { TModelSpec } from 'maistro_v1-data-provider';
 
 export const data: TModelSpec[] = [
   {

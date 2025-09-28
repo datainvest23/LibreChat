@@ -1,5 +1,5 @@
-const { SplitStreamHandler } = require('@librechat/agents');
-const { anthropicSettings } = require('librechat-data-provider');
+const { SplitStreamHandler } = require('@maistro_v1/agents');
+const { anthropicSettings } = require('maistro_v1-data-provider');
 const AnthropicClient = require('~/app/clients/AnthropicClient');
 
 const HUMAN_PROMPT = '\n\nHuman:';

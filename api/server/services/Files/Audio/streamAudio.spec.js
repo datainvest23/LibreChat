@@ -13,7 +13,7 @@ jest.mock('~/models/Message', () => {
 jest.mock('~/cache/getLogStores', () => {
   return jest.fn().mockImplementation(() => {
     const EventEmitter = require('events');
-    const { CacheKeys } = require('librechat-data-provider');
+    const { CacheKeys } = require('maistro_v1-data-provider');
 
     class KeyvMongo extends EventEmitter {
       constructor(url = 'mongodb://127.0.0.1:27017', options) {

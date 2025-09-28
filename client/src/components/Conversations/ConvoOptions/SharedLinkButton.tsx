@@ -8,8 +8,8 @@ import {
   Label,
   OGDialogTemplate,
   useToastContext,
-} from '@librechat/client';
-import type { TSharedLinkGetResponse } from 'librechat-data-provider';
+} from '@maistro_v1/client';
+import type { TSharedLinkGetResponse } from 'maistro_v1-data-provider';
 import {
   useCreateSharedLinkMutation,
   useUpdateSharedLinkMutation,

@@ -9,8 +9,8 @@ import {
   OGDialogHeader,
   OGDialogTitle,
   Progress,
-} from '@librechat/client';
-import type { TUser, TVerify2FARequest } from 'librechat-data-provider';
+} from '@maistro_v1/client';
+import type { TUser, TVerify2FARequest } from 'maistro_v1-data-provider';
 import {
   useConfirmTwoFactorMutation,
   useDisableTwoFactorMutation,

@@ -4,8 +4,8 @@ const passport = require('passport');
 const client = require('openid-client');
 const jwtDecode = require('jsonwebtoken/decode');
 const { HttpsProxyAgent } = require('https-proxy-agent');
-const { hashToken, logger } = require('@librechat/data-schemas');
-const { CacheKeys, ErrorTypes } = require('librechat-data-provider');
+const { hashToken, logger } = require('@maistro_v1/data-schemas');
+const { CacheKeys, ErrorTypes } = require('maistro_v1-data-provider');
 const { Strategy: OpenIDStrategy } = require('openid-client/passport');
 const {
   isEnabled,
@@ -13,7 +13,7 @@ const {
   safeStringify,
   findOpenIDUser,
   getBalanceConfig,
-} = require('@librechat/api');
+} = require('@maistro_v1/api');
 const { getStrategyFunctions } = require('~/server/services/Files/strategies');
 const { isEmailDomainAllowed } = require('~/server/services/domains');
 const { findUser, createUser, updateUser } = require('~/models');

@@ -1,8 +1,8 @@
 import { useQueryClient } from '@tanstack/react-query';
-import { QueryKeys } from 'librechat-data-provider';
-import type { ConversationListResponse } from 'librechat-data-provider';
+import { QueryKeys } from 'maistro_v1-data-provider';
+import type { ConversationListResponse } from 'maistro_v1-data-provider';
 import type { InfiniteData } from '@tanstack/react-query';
-import type t from 'librechat-data-provider';
+import type t from 'maistro_v1-data-provider';
 
 const useUpdateTagsInConvo = () => {
   const queryClient = useQueryClient();

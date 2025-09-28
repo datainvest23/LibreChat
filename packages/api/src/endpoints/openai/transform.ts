@@ -1,5 +1,5 @@
-import { EModelEndpoint } from 'librechat-data-provider';
-import type { ClientOptions } from '@librechat/agents';
+import { EModelEndpoint } from 'maistro_v1-data-provider';
+import type { ClientOptions } from '@maistro_v1/agents';
 import type * as t from '~/types';
 import { knownOpenAIParams } from './llm';
 

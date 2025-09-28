@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useFormContext } from 'react-hook-form';
-import { useUpdateUserPluginsMutation } from 'librechat-data-provider/react-query';
+import { useUpdateUserPluginsMutation } from 'maistro_v1-data-provider/react-query';
 import {
   OGDialog,
   OGDialogTrigger,
@@ -8,8 +8,8 @@ import {
   OGDialogTemplate,
   TrashIcon,
   useToastContext,
-} from '@librechat/client';
-import type { TPlugin } from 'librechat-data-provider';
+} from '@maistro_v1/client';
+import type { TPlugin } from 'maistro_v1-data-provider';
 import { useLocalize } from '~/hooks';
 import { cn } from '~/utils';
 

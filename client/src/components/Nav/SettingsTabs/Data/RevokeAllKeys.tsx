@@ -1,5 +1,5 @@
 import React from 'react';
-import { Label } from '@librechat/client';
+import { Label } from '@maistro_v1/client';
 import { RevokeKeysButton } from './RevokeKeysButton';
 import { useLocalize } from '~/hooks';
 

@@ -1,6 +1,6 @@
-import { logger } from '@librechat/data-schemas';
-import { removeNullishValues } from 'librechat-data-provider';
-import type { TCustomConfig, TConfigDefaults } from 'librechat-data-provider';
+import { logger } from '@maistro_v1/data-schemas';
+import { removeNullishValues } from 'maistro_v1-data-provider';
+import type { TCustomConfig, TConfigDefaults } from 'maistro_v1-data-provider';
 import type { AppConfig } from '~/types/config';
 import { isMemoryEnabled } from '~/memory/config';
 

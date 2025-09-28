@@ -1,10 +1,10 @@
-jest.mock('librechat-data-provider', () => ({
-  ...jest.requireActual('librechat-data-provider'),
+jest.mock('maistro_v1-data-provider', () => ({
+  ...jest.requireActual('maistro_v1-data-provider'),
   extractVariableName: jest.fn(),
 }));
 
-jest.mock('@librechat/data-schemas', () => ({
-  ...jest.requireActual('@librechat/data-schemas'),
+jest.mock('@maistro_v1/data-schemas', () => ({
+  ...jest.requireActual('@maistro_v1/data-schemas'),
   logger: {
     debug: jest.fn(),
     warn: jest.fn(),
@@ -12,8 +12,8 @@ jest.mock('@librechat/data-schemas', () => ({
 }));
 
 const { checkWebSearchConfig } = require('./checks');
-const { logger } = require('@librechat/data-schemas');
-const { extractVariableName } = require('librechat-data-provider');
+const { logger } = require('@maistro_v1/data-schemas');
+const { extractVariableName } = require('maistro_v1-data-provider');
 
 describe('checkWebSearchConfig', () => {
   let originalEnv;
@@ -144,7 +144,7 @@ describe('checkWebSearchConfig', () => {
 
       expect(logger.warn).toHaveBeenCalledWith(
         expect.stringContaining(
-          'More info: https://www.librechat.ai/docs/configuration/librechat_yaml/web_search',
+          'More info: https://www.maistro_v1.ai/docs/configuration/maistro_v1_yaml/web_search',
         ),
       );
     });

@@ -1,4 +1,4 @@
-import type * as t from 'librechat-data-provider';
+import type * as t from 'maistro_v1-data-provider';
 import type { TPluginMap } from '~/common';
 
 /** Maps Attachments by `toolCallId` for quick lookup */

@@ -1,4 +1,4 @@
-import { ContentTypes } from 'librechat-data-provider';
+import { ContentTypes } from 'maistro_v1-data-provider';
 import { HumanMessage, AIMessage, SystemMessage } from '@langchain/core/messages';
 import { formatContentStrings } from './content';
 

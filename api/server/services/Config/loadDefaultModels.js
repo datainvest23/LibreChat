@@ -1,5 +1,5 @@
-const { logger } = require('@librechat/data-schemas');
-const { EModelEndpoint } = require('librechat-data-provider');
+const { logger } = require('@maistro_v1/data-schemas');
+const { EModelEndpoint } = require('maistro_v1-data-provider');
 const {
   getAnthropicModels,
   getBedrockModels,

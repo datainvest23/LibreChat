@@ -1,4 +1,4 @@
-import { SheetPaths, TextPaths, FilePaths, CodePaths } from '@librechat/client';
+import { SheetPaths, TextPaths, FilePaths, CodePaths } from '@maistro_v1/client';
 import {
   megabyte,
   QueryKeys,
@@ -6,8 +6,8 @@ import {
   EToolResources,
   codeTypeMapping,
   fileConfig as defaultFileConfig,
-} from 'librechat-data-provider';
-import type { TFile, EndpointFileConfig, FileConfig } from 'librechat-data-provider';
+} from 'maistro_v1-data-provider';
+import type { TFile, EndpointFileConfig, FileConfig } from 'maistro_v1-data-provider';
 import type { QueryClient } from '@tanstack/react-query';
 import type { ExtendedFile } from '~/common';
 

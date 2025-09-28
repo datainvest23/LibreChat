@@ -1,8 +1,8 @@
 const jwt = require('jsonwebtoken');
-const { isEnabled } = require('@librechat/api');
+const { isEnabled } = require('@maistro_v1/api');
 const createValidateImageRequest = require('~/server/middleware/validateImageRequest');
 
-jest.mock('@librechat/api', () => ({
+jest.mock('@maistro_v1/api', () => ({
   isEnabled: jest.fn(),
 }));
 
@@ -48,7 +48,7 @@ describe('validateImageRequest middleware', () => {
     });
   });
 
-  describe('Standard LibreChat token flow', () => {
+  describe('Standard Maistro_v1 token flow', () => {
     beforeEach(() => {
       validateImageRequest = createValidateImageRequest(true);
     });

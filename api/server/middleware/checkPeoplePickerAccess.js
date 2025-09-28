@@ -1,4 +1,4 @@
-const { PrincipalType, PermissionTypes, Permissions } = require('librechat-data-provider');
+const { PrincipalType, PermissionTypes, Permissions } = require('maistro_v1-data-provider');
 const { getRoleByName } = require('~/models/Role');
 const { logger } = require('~/config');
 

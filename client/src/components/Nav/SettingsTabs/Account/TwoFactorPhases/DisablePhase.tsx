@@ -8,7 +8,7 @@ import {
   InputOTPSlot,
   InputOTPSeparator,
   Spinner,
-} from '@librechat/client';
+} from '@maistro_v1/client';
 import { useLocalize } from '~/hooks';
 
 const fadeAnimation = {

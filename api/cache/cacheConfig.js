@@ -1,7 +1,7 @@
 const fs = require('fs');
-const { logger } = require('@librechat/data-schemas');
-const { math, isEnabled } = require('@librechat/api');
-const { CacheKeys } = require('librechat-data-provider');
+const { logger } = require('@maistro_v1/data-schemas');
+const { math, isEnabled } = require('@maistro_v1/api');
+const { CacheKeys } = require('maistro_v1-data-provider');
 
 // To ensure that different deployments do not interfere with each other's cache, we use a prefix for the Redis keys.
 // This prefix is usually the deployment ID, which is often passed to the container or pod as an env var.

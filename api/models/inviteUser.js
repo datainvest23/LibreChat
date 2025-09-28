@@ -1,6 +1,6 @@
 const mongoose = require('mongoose');
-const { getRandomValues } = require('@librechat/api');
-const { logger, hashToken } = require('@librechat/data-schemas');
+const { getRandomValues } = require('@maistro_v1/api');
+const { logger, hashToken } = require('@maistro_v1/data-schemas');
 const { createToken, findToken } = require('~/models');
 
 /**

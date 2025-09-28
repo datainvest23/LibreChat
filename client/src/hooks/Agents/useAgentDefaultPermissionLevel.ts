@@ -1,4 +1,4 @@
-import { Permissions, PermissionBits, PermissionTypes } from 'librechat-data-provider';
+import { Permissions, PermissionBits, PermissionTypes } from 'maistro_v1-data-provider';
 import { useHasAccess } from '~/hooks/Roles';
 
 /**

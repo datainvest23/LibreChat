@@ -1,6 +1,6 @@
 import { Dispatcher, ProxyAgent } from 'undici';
-import { AnthropicClientOptions } from '@librechat/agents';
-import { anthropicSettings, removeNullishValues } from 'librechat-data-provider';
+import { AnthropicClientOptions } from '@maistro_v1/agents';
+import { anthropicSettings, removeNullishValues } from 'maistro_v1-data-provider';
 import type { AnthropicLLMConfigResult, AnthropicConfigOptions } from '~/types/anthropic';
 import { checkPromptCacheSupport, getClaudeHeaders, configureReasoning } from './helpers';
 

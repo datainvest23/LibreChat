@@ -1,12 +1,12 @@
-const { logger } = require('@librechat/data-schemas');
-const { Tools, CacheKeys, Constants, FileSources } = require('librechat-data-provider');
+const { logger } = require('@maistro_v1/data-schemas');
+const { Tools, CacheKeys, Constants, FileSources } = require('maistro_v1-data-provider');
 const {
   webSearchKeys,
   MCPOAuthHandler,
   MCPTokenStorage,
   normalizeHttpError,
   extractWebSearchEnvVars,
-} = require('@librechat/api');
+} = require('@maistro_v1/api');
 const {
   getFiles,
   findToken,

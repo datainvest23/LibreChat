@@ -1,5 +1,5 @@
 import axios from 'axios';
-import { logger } from '@librechat/data-schemas';
+import { logger } from '@maistro_v1/data-schemas';
 import type { AxiosInstance, AxiosProxyConfig, AxiosError } from 'axios';
 
 /**

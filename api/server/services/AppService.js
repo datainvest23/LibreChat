@@ -1,4 +1,4 @@
-const { FileSources, EModelEndpoint, getConfigDefaults } = require('librechat-data-provider');
+const { FileSources, EModelEndpoint, getConfigDefaults } = require('maistro_v1-data-provider');
 const {
   isEnabled,
   loadOCRConfig,
@@ -6,7 +6,7 @@ const {
   agentsConfigSetup,
   loadWebSearchConfig,
   loadDefaultInterface,
-} = require('@librechat/api');
+} = require('@maistro_v1/api');
 const {
   checkWebSearchConfig,
   checkVariables,

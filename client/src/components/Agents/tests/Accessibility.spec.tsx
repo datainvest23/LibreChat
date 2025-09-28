@@ -6,7 +6,7 @@ import AgentGrid from '../AgentGrid';
 import AgentCard from '../AgentCard';
 import SearchBar from '../SearchBar';
 import ErrorDisplay from '../ErrorDisplay';
-import * as t from 'librechat-data-provider';
+import * as t from 'maistro_v1-data-provider';
 
 // Mock matchMedia
 Object.defineProperty(window, 'matchMedia', {

@@ -8,8 +8,8 @@ const {
   anthropicSettings,
   getResponseSender,
   validateVisionModel,
-} = require('librechat-data-provider');
-const { SplitStreamHandler: _Handler } = require('@librechat/agents');
+} = require('maistro_v1-data-provider');
+const { SplitStreamHandler: _Handler } = require('@maistro_v1/agents');
 const {
   Tokenizer,
   createFetch,
@@ -20,7 +20,7 @@ const {
   checkPromptCacheSupport,
   getModelMaxOutputTokens,
   createStreamEventHandlers,
-} = require('@librechat/api');
+} = require('@maistro_v1/api');
 const {
   truncateText,
   formatMessage,
@@ -256,7 +256,7 @@ class AnthropicClient extends BaseClient {
   }
 
   /**
-   * Get Token Count for LibreChat Message
+   * Get Token Count for Maistro_v1 Message
    * @param {TMessage} responseMessage
    * @returns {number}
    */

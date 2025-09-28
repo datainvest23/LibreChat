@@ -1,9 +1,9 @@
-const { Providers } = require('@librechat/agents');
-const { Constants, EModelEndpoint } = require('librechat-data-provider');
+const { Providers } = require('@maistro_v1/agents');
+const { Constants, EModelEndpoint } = require('maistro_v1-data-provider');
 const AgentClient = require('./client');
 
-jest.mock('@librechat/agents', () => ({
-  ...jest.requireActual('@librechat/agents'),
+jest.mock('@maistro_v1/agents', () => ({
+  ...jest.requireActual('@maistro_v1/agents'),
   createMetadataAggregator: () => ({
     handleLLMEnd: jest.fn(),
     collected: [],
@@ -1260,7 +1260,7 @@ describe('AgentClient - titleConvo', () => {
 
     it('should handle mixed content types correctly', async () => {
       const { HumanMessage } = require('@langchain/core/messages');
-      const { ContentTypes } = require('librechat-data-provider');
+      const { ContentTypes } = require('maistro_v1-data-provider');
 
       const messages = [
         new HumanMessage({

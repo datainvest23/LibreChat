@@ -1,10 +1,10 @@
-import { connectDb } from '@librechat/backend/db/connect';
+import { connectDb } from '@maistro_v1/backend/db/connect';
 import {
   findUser,
   deleteConvos,
   deleteMessages,
   deleteAllUserSessions,
-} from '@librechat/backend/models';
+} from '@maistro_v1/backend/models';
 
 type TUser = { email: string; password: string };
 

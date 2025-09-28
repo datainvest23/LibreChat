@@ -1,7 +1,7 @@
-const { sleep } = require('@librechat/agents');
-const { logger } = require('@librechat/data-schemas');
+const { sleep } = require('@maistro_v1/agents');
+const { logger } = require('@maistro_v1/data-schemas');
 const { tool: toolFn, DynamicStructuredTool } = require('@langchain/core/tools');
-const { getToolkitKey, hasCustomUserVars, getUserMCPAuthMap } = require('@librechat/api');
+const { getToolkitKey, hasCustomUserVars, getUserMCPAuthMap } = require('@maistro_v1/api');
 const {
   Tools,
   Constants,
@@ -15,7 +15,7 @@ const {
   AgentCapabilities,
   defaultAgentCapabilities,
   validateAndParseOpenAPISpec,
-} = require('librechat-data-provider');
+} = require('maistro_v1-data-provider');
 const {
   createActionTool,
   decryptMetadata,

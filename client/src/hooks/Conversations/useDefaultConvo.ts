@@ -1,11 +1,11 @@
-import { excludedKeys } from 'librechat-data-provider';
-import { useGetModelsQuery } from 'librechat-data-provider/react-query';
+import { excludedKeys } from 'maistro_v1-data-provider';
+import { useGetModelsQuery } from 'maistro_v1-data-provider/react-query';
 import type {
   TEndpointsConfig,
   TModelsConfig,
   TConversation,
   TPreset,
-} from 'librechat-data-provider';
+} from 'maistro_v1-data-provider';
 import { getDefaultEndpoint, buildDefaultConvo } from '~/utils';
 import { useGetEndpointsQuery } from '~/data-provider';
 

@@ -2,14 +2,14 @@ import { useState, useRef } from 'react';
 import { Folder } from 'lucide-react';
 import * as Ariakit from '@ariakit/react';
 import { useFormContext } from 'react-hook-form';
-import { SharePointIcon, AttachmentIcon, DropdownPopup } from '@librechat/client';
+import { SharePointIcon, AttachmentIcon, DropdownPopup } from '@maistro_v1/client';
 import {
   EModelEndpoint,
   EToolResources,
   mergeFileConfig,
   AgentCapabilities,
   fileConfig as defaultFileConfig,
-} from 'librechat-data-provider';
+} from 'maistro_v1-data-provider';
 import type { ExtendedFile, AgentForm } from '~/common';
 import useSharePointFileHandling from '~/hooks/Files/useSharePointFileHandling';
 import { useGetFileConfig, useGetStartupConfig } from '~/data-provider';

@@ -1,4 +1,4 @@
-const { Time, CacheKeys } = require('librechat-data-provider');
+const { Time, CacheKeys } = require('maistro_v1-data-provider');
 const { isEnabled } = require('~/server/utils');
 const getLogStores = require('./getLogStores');
 

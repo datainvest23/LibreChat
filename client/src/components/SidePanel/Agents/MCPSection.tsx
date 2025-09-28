@@ -1,6 +1,6 @@
 import { useCallback } from 'react';
 import { useLocalize } from '~/hooks';
-import { useToastContext } from '@librechat/client';
+import { useToastContext } from '@maistro_v1/client';
 import { useAgentPanelContext } from '~/Providers/AgentPanelContext';
 import MCP from '~/components/SidePanel/Builder/MCP';
 import { Panel, isEphemeralAgent } from '~/common';

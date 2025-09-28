@@ -2,15 +2,15 @@ import React, { useRef, useState, useMemo } from 'react';
 import * as Ariakit from '@ariakit/react';
 import { useRecoilState } from 'recoil';
 import { FileSearch, ImageUpIcon, TerminalSquareIcon, FileType2Icon } from 'lucide-react';
-import { EToolResources, EModelEndpoint, defaultAgentCapabilities } from 'librechat-data-provider';
+import { EToolResources, EModelEndpoint, defaultAgentCapabilities } from 'maistro_v1-data-provider';
 import {
   FileUpload,
   TooltipAnchor,
   DropdownPopup,
   AttachmentIcon,
   SharePointIcon,
-} from '@librechat/client';
-import type { EndpointFileConfig } from 'librechat-data-provider';
+} from '@maistro_v1/client';
+import type { EndpointFileConfig } from 'maistro_v1-data-provider';
 import {
   useAgentToolPermissions,
   useAgentCapabilities,

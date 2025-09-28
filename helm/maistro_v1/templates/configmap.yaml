@@ -1,0 +1,10 @@
+{{- if .Values.maistro_v1.configYamlContent }}
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ include "maistro_v1.fullname" $ }}-config
+data:
+  maistro_v1.yaml: |
+{{ .Values.maistro_v1.configYamlContent | toYaml | indent 4 }}
+
+{{- end }}

@@ -1,3 +1,3 @@
-import type { TConfig } from 'librechat-data-provider';
+import type { TConfig } from 'maistro_v1-data-provider';
 
 export type TCustomEndpointsConfig = Partial<{ [key: string]: Omit<TConfig, 'order'> }>;

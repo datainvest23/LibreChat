@@ -1,5 +1,5 @@
-import { OGDialogContent, OGDialog } from '@librechat/client';
-import type { TPromptGroup } from 'librechat-data-provider';
+import { OGDialogContent, OGDialog } from '@maistro_v1/client';
+import type { TPromptGroup } from 'maistro_v1-data-provider';
 import PromptDetails from './PromptDetails';
 
 const PreviewPrompt = ({

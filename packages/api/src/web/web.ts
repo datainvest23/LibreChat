@@ -4,13 +4,13 @@ import type {
   TCustomConfig,
   SearchProviders,
   TWebSearchConfig,
-} from 'librechat-data-provider';
+} from 'maistro_v1-data-provider';
 import {
   SearchCategories,
   SafeSearchTypes,
   extractVariableName,
   AuthType,
-} from 'librechat-data-provider';
+} from 'maistro_v1-data-provider';
 
 export function loadWebSearchConfig(
   config: TCustomConfig['webSearch'],

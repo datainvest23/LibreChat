@@ -9,7 +9,7 @@ const {
   AccessRoleIds,
   PrincipalType,
   PermissionBits,
-} = require('librechat-data-provider');
+} = require('maistro_v1-data-provider');
 
 // Mock modules before importing
 jest.mock('~/server/services/Config', () => ({

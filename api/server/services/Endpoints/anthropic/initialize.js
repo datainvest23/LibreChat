@@ -1,5 +1,5 @@
-const { getLLMConfig } = require('@librechat/api');
-const { EModelEndpoint } = require('librechat-data-provider');
+const { getLLMConfig } = require('@maistro_v1/api');
+const { EModelEndpoint } = require('maistro_v1-data-provider');
 const { getUserKey, checkUserKeyExpiry } = require('~/server/services/UserService');
 const AnthropicClient = require('~/app/clients/AnthropicClient');
 

@@ -1,6 +1,6 @@
 import { ProxyAgent } from 'undici';
-import { Providers } from '@librechat/agents';
-import { KnownEndpoints, EModelEndpoint } from 'librechat-data-provider';
+import { Providers } from '@maistro_v1/agents';
+import { KnownEndpoints, EModelEndpoint } from 'maistro_v1-data-provider';
 import type * as t from '~/types';
 import { getLLMConfig as getAnthropicLLMConfig } from '~/endpoints/anthropic/llm';
 import { transformToOpenAIConfig } from './transform';
@@ -86,8 +86,8 @@ export function getOpenAIConfig(
   if (useOpenRouter || isVercel) {
     configOptions.defaultHeaders = Object.assign(
       {
-        'HTTP-Referer': 'https://librechat.ai',
-        'X-Title': 'LibreChat',
+        'HTTP-Referer': 'https://maistro_v1.ai',
+        'X-Title': 'Maistro_v1',
       },
       headers,
     );

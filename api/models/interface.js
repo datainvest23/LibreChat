@@ -1,5 +1,5 @@
-const { logger } = require('@librechat/data-schemas');
-const { updateInterfacePermissions: updateInterfacePerms } = require('@librechat/api');
+const { logger } = require('@maistro_v1/data-schemas');
+const { updateInterfacePermissions: updateInterfacePerms } = require('@maistro_v1/api');
 const { getRoleByName, updateAccessPermissions } = require('./Role');
 
 /**

@@ -1,5 +1,5 @@
 import { atom } from 'recoil';
-import { TPreset } from 'librechat-data-provider';
+import { TPreset } from 'maistro_v1-data-provider';
 
 const defaultPreset = atom<TPreset | null>({
   key: 'defaultPreset',

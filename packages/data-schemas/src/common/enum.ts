@@ -1,4 +1,4 @@
-import { PermissionBits } from 'librechat-data-provider';
+import { PermissionBits } from 'maistro_v1-data-provider';
 
 /**
  * Common role combinations

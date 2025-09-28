@@ -1,5 +1,5 @@
-const { isEnabled } = require('@librechat/api');
-const { EModelEndpoint, CacheKeys, Constants, googleSettings } = require('librechat-data-provider');
+const { isEnabled } = require('@maistro_v1/api');
+const { EModelEndpoint, CacheKeys, Constants, googleSettings } = require('maistro_v1-data-provider');
 const getLogStores = require('~/cache/getLogStores');
 const initializeClient = require('./initialize');
 const { saveConvo } = require('~/models');

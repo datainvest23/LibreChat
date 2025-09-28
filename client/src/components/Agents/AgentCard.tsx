@@ -1,6 +1,6 @@
 import React, { useMemo } from 'react';
-import { Label } from '@librechat/client';
-import type t from 'librechat-data-provider';
+import { Label } from '@maistro_v1/client';
+import type t from 'maistro_v1-data-provider';
 import { useLocalize, TranslationKeys, useAgentCategories } from '~/hooks';
 import { cn, renderAgentAvatar, getContactDisplayName } from '~/utils';
 

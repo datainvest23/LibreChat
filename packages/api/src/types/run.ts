@@ -1,5 +1,5 @@
-import type { Providers, ClientOptions } from '@librechat/agents';
-import type { AgentModelParameters } from 'librechat-data-provider';
+import type { Providers, ClientOptions } from '@maistro_v1/agents';
+import type { AgentModelParameters } from 'maistro_v1-data-provider';
 import type { OpenAIConfiguration } from './openai';
 
 export type RunLLMConfig = {

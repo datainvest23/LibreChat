@@ -1,13 +1,13 @@
 const { z } = require('zod');
 const fs = require('fs').promises;
 const { nanoid } = require('nanoid');
-const { logger } = require('@librechat/data-schemas');
+const { logger } = require('@maistro_v1/data-schemas');
 const {
   agentCreateSchema,
   agentUpdateSchema,
   mergeAgentOcrConversion,
   convertOcrToContextInPlace,
-} = require('@librechat/api');
+} = require('@maistro_v1/api');
 const {
   Tools,
   Constants,
@@ -20,7 +20,7 @@ const {
   PermissionBits,
   actionDelimiter,
   removeNullishValues,
-} = require('librechat-data-provider');
+} = require('maistro_v1-data-provider');
 const {
   getListAgentsByAccess,
   countPromotedAgents,

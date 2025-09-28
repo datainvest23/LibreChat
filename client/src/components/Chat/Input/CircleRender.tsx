@@ -1,6 +1,6 @@
 import React from 'react';
-import { ECallState } from 'librechat-data-provider';
-import { CircleIcon, CircleDotsIcon } from '@librechat/client';
+import { ECallState } from 'maistro_v1-data-provider';
+import { CircleIcon, CircleDotsIcon } from '@maistro_v1/client';
 
 const CircleRender = ({ rmsLevel, isCameraOn, state }) => {
   const getIconComponent = (state) => {

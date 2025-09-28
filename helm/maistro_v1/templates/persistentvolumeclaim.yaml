@@ -1,0 +1,16 @@
+{{- if .Values.maistro_v1.imageVolume.enabled }}
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: {{ include "maistro_v1.fullname" $ }}-images
+spec:
+  accessModes:
+    - {{ .Values.maistro_v1.imageVolume.accessModes }}
+{{- if .Values.maistro_v1.imageVolume.storageClassName }}
+  storageClassName: {{ .Values.maistro_v1.imageVolume.storageClassName }}
+{{- end }}
+  volumeMode: Filesystem
+  resources:
+    requests:
+      storage: {{ .Values.maistro_v1.imageVolume.size }}
+{{- end }}

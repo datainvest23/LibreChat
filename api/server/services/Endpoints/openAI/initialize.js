@@ -1,4 +1,4 @@
-const { ErrorTypes, EModelEndpoint, mapModelToAzureConfig } = require('librechat-data-provider');
+const { ErrorTypes, EModelEndpoint, mapModelToAzureConfig } = require('maistro_v1-data-provider');
 const {
   isEnabled,
   resolveHeaders,
@@ -6,7 +6,7 @@ const {
   getOpenAIConfig,
   getAzureCredentials,
   createHandleLLMNewToken,
-} = require('@librechat/api');
+} = require('@maistro_v1/api');
 const { getUserKeyValues, checkUserKeyExpiry } = require('~/server/services/UserService');
 const OpenAIClient = require('~/app/clients/OpenAIClient');
 

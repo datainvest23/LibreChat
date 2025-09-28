@@ -1,5 +1,5 @@
-const { logger } = require('@librechat/data-schemas');
-const { removeNullishValues } = require('librechat-data-provider');
+const { logger } = require('@maistro_v1/data-schemas');
+const { removeNullishValues } = require('maistro_v1-data-provider');
 
 /**
  * Loads and maps the Cloudflare Turnstile configuration.

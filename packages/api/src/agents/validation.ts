@@ -1,6 +1,6 @@
 import { z } from 'zod';
-import { ViolationTypes, ErrorTypes } from 'librechat-data-provider';
-import type { Agent, TModelsConfig } from 'librechat-data-provider';
+import { ViolationTypes, ErrorTypes } from 'maistro_v1-data-provider';
+import type { Agent, TModelsConfig } from 'maistro_v1-data-provider';
 import type { Request, Response } from 'express';
 
 /** Avatar schema shared between create and update */

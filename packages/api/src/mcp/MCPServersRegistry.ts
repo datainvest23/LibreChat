@@ -1,8 +1,8 @@
 import pick from 'lodash/pick';
 import pickBy from 'lodash/pickBy';
 import mapValues from 'lodash/mapValues';
-import { logger } from '@librechat/data-schemas';
-import { Constants } from 'librechat-data-provider';
+import { logger } from '@maistro_v1/data-schemas';
+import { Constants } from 'maistro_v1-data-provider';
 import type { MCPConnection } from '~/mcp/connection';
 import type { JsonSchemaType } from '~/types';
 import type * as t from '~/mcp/types';
@@ -118,7 +118,7 @@ export class MCPServersRegistry {
     this.toolFunctions = allToolFunctions;
   }
 
-  /** Converts server tools to LibreChat-compatible tool functions format */
+  /** Converts server tools to Maistro_v1-compatible tool functions format */
   public async getToolFunctions(
     serverName: string,
     conn: MCPConnection,

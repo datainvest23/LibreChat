@@ -1,4 +1,4 @@
-const { SystemRoles } = require('librechat-data-provider');
+const { SystemRoles } = require('maistro_v1-data-provider');
 
 function checkAdmin(req, res, next) {
   try {

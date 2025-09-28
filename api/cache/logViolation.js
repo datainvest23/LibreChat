@@ -1,5 +1,5 @@
 const { isEnabled } = require('~/server/utils');
-const { ViolationTypes } = require('librechat-data-provider');
+const { ViolationTypes } = require('maistro_v1-data-provider');
 const getLogStores = require('./getLogStores');
 const banViolation = require('./banViolation');
 

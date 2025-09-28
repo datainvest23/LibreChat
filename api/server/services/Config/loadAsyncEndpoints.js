@@ -1,7 +1,7 @@
 const path = require('path');
-const { logger } = require('@librechat/data-schemas');
-const { EModelEndpoint } = require('librechat-data-provider');
-const { loadServiceKey, isUserProvided } = require('@librechat/api');
+const { logger } = require('@maistro_v1/data-schemas');
+const { EModelEndpoint } = require('maistro_v1-data-provider');
+const { loadServiceKey, isUserProvided } = require('@maistro_v1/api');
 const { config } = require('./EndpointService');
 
 const { openAIApiKey, azureOpenAIApiKey, useAzurePlugins, userProvidedOpenAI, googleKey } = config;

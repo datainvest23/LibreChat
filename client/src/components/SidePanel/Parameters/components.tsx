@@ -1,5 +1,5 @@
-import { ComponentTypes } from 'librechat-data-provider';
-import type { DynamicSettingProps } from 'librechat-data-provider';
+import { ComponentTypes } from 'maistro_v1-data-provider';
+import type { DynamicSettingProps } from 'maistro_v1-data-provider';
 import {
   DynamicCombobox,
   DynamicDropdown,

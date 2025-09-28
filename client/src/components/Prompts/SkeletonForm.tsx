@@ -1,4 +1,4 @@
-import { Skeleton } from '@librechat/client';
+import { Skeleton } from '@maistro_v1/client';
 
 export default function SkeletonForm() {
   return (

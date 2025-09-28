@@ -1,4 +1,4 @@
-import { TooltipAnchor, Button, Sidebar } from '@librechat/client';
+import { TooltipAnchor, Button, Sidebar } from '@maistro_v1/client';
 import { useLocalize } from '~/hooks';
 import { cn } from '~/utils';
 

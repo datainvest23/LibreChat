@@ -1,5 +1,5 @@
-import { Checkbox } from '@librechat/client';
-import { Capabilities } from 'librechat-data-provider';
+import { Checkbox } from '@maistro_v1/client';
+import { Capabilities } from 'maistro_v1-data-provider';
 import { useFormContext, Controller } from 'react-hook-form';
 import type { AssistantForm } from '~/common';
 import { useLocalize } from '~/hooks';

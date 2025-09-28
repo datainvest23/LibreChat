@@ -1,6 +1,6 @@
-const { sendEvent } = require('@librechat/api');
-const { logger } = require('@librechat/data-schemas');
-const { getResponseSender } = require('librechat-data-provider');
+const { sendEvent } = require('@maistro_v1/api');
+const { logger } = require('@maistro_v1/data-schemas');
+const { getResponseSender } = require('maistro_v1-data-provider');
 const {
   handleAbortError,
   createAbortController,

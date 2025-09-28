@@ -1,13 +1,13 @@
-const { logger } = require('@librechat/data-schemas');
+const { logger } = require('@maistro_v1/data-schemas');
 const { SerpAPI } = require('@langchain/community/tools/serpapi');
 const { Calculator } = require('@langchain/community/tools/calculator');
-const { EnvVar, createCodeExecutionTool, createSearchTool } = require('@librechat/agents');
+const { EnvVar, createCodeExecutionTool, createSearchTool } = require('@maistro_v1/agents');
 const {
   checkAccess,
   createSafeUser,
   mcpToolPattern,
   loadWebSearchAuth,
-} = require('@librechat/api');
+} = require('@maistro_v1/api');
 const {
   Tools,
   Constants,
@@ -15,7 +15,7 @@ const {
   EToolResources,
   PermissionTypes,
   replaceSpecialVars,
-} = require('librechat-data-provider');
+} = require('maistro_v1-data-provider');
 const {
   availableTools,
   manifestToolMap,

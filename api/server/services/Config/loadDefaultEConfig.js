@@ -1,4 +1,4 @@
-const { EModelEndpoint, getEnabledEndpoints } = require('librechat-data-provider');
+const { EModelEndpoint, getEnabledEndpoints } = require('maistro_v1-data-provider');
 const loadAsyncEndpoints = require('./loadAsyncEndpoints');
 const { config } = require('./EndpointService');
 

@@ -1,4 +1,4 @@
-import { RegenerateIcon } from '@librechat/client';
+import { RegenerateIcon } from '@maistro_v1/client';
 import type { TGenButtonProps } from '~/common';
 import { useLocalize } from '~/hooks';
 import Button from './Button';

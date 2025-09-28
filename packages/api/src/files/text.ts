@@ -1,8 +1,8 @@
 import axios from 'axios';
 import FormData from 'form-data';
 import { createReadStream } from 'fs';
-import { logger } from '@librechat/data-schemas';
-import { FileSources } from 'librechat-data-provider';
+import { logger } from '@maistro_v1/data-schemas';
+import { FileSources } from 'maistro_v1-data-provider';
 import type { Request as ServerRequest } from 'express';
 import { logAxiosError, readFileAsString } from '~/utils';
 import { generateShortLivedToken } from '~/crypto/jwt';

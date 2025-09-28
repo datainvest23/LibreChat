@@ -1,9 +1,9 @@
 const axios = require('axios');
-const { Providers } = require('@librechat/agents');
-const { logger } = require('@librechat/data-schemas');
+const { Providers } = require('@maistro_v1/agents');
+const { logger } = require('@maistro_v1/data-schemas');
 const { HttpsProxyAgent } = require('https-proxy-agent');
-const { logAxiosError, inputSchema, processModelData } = require('@librechat/api');
-const { EModelEndpoint, defaultModels, CacheKeys } = require('librechat-data-provider');
+const { logAxiosError, inputSchema, processModelData } = require('@maistro_v1/api');
+const { EModelEndpoint, defaultModels, CacheKeys } = require('maistro_v1-data-provider');
 const { OllamaClient } = require('~/app/clients/OllamaClient');
 const { isUserProvided } = require('~/server/utils');
 const getLogStores = require('~/cache/getLogStores');

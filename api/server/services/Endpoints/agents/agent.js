@@ -1,10 +1,10 @@
-const { Providers } = require('@librechat/agents');
+const { Providers } = require('@maistro_v1/agents');
 const {
   primeResources,
   getModelMaxTokens,
-  extractLibreChatParams,
+  extractMaistro_v1Params,
   optionalChainWithEmptyCheck,
-} = require('@librechat/api');
+} = require('@maistro_v1/api');
 const {
   ErrorTypes,
   EModelEndpoint,
@@ -12,7 +12,7 @@ const {
   isAgentsEndpoint,
   replaceSpecialVars,
   providerEndpointMap,
-} = require('librechat-data-provider');
+} = require('maistro_v1-data-provider');
 const generateArtifactsPrompt = require('~/app/clients/prompts/artifacts');
 const { getProviderConfig } = require('~/server/services/Endpoints');
 const { processFiles } = require('~/server/services/Files/process');
@@ -69,7 +69,7 @@ const initializeAgent = async ({
     ),
   );
 
-  const { resendFiles, maxContextTokens, modelOptions } = extractLibreChatParams(_modelOptions);
+  const { resendFiles, maxContextTokens, modelOptions } = extractMaistro_v1Params(_modelOptions);
 
   if (isInitialAgent && conversationId != null && resendFiles) {
     const fileIds = (await getConvoFiles(conversationId)) ?? [];
@@ -157,7 +157,7 @@ const initializeAgent = async ({
     agent.provider = options.provider;
   }
 
-  /** @type {import('@librechat/agents').GenericTool[]} */
+  /** @type {import('@maistro_v1/agents').GenericTool[]} */
   let tools = options.tools?.length ? options.tools : structuredTools;
   if (
     (agent.provider === Providers.GOOGLE || agent.provider === Providers.VERTEXAI) &&
@@ -175,7 +175,7 @@ const initializeAgent = async ({
     tools = structuredTools.concat(options.tools);
   }
 
-  /** @type {import('@librechat/agents').ClientOptions} */
+  /** @type {import('@maistro_v1/agents').ClientOptions} */
   agent.model_parameters = { ...options.llmConfig };
   if (options.configOptions) {
     agent.model_parameters.configuration = options.configOptions;

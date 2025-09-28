@@ -1,6 +1,6 @@
 import { useState, useEffect, useMemo } from 'react';
-import { defaultAssistantsVersion } from 'librechat-data-provider';
-import type { Action, TEndpointsConfig, AssistantsEndpoint } from 'librechat-data-provider';
+import { defaultAssistantsVersion } from 'maistro_v1-data-provider';
+import type { Action, TEndpointsConfig, AssistantsEndpoint } from 'maistro_v1-data-provider';
 import type { ActionsEndpoint } from '~/common';
 import {
   useGetActionsQuery,

@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
-import { PermissionBits } from 'librechat-data-provider';
-import type { TAgentsMap } from 'librechat-data-provider';
+import { PermissionBits } from 'maistro_v1-data-provider';
+import type { TAgentsMap } from 'maistro_v1-data-provider';
 import { useListAgentsQuery } from '~/data-provider';
 import { mapAgents } from '~/utils';
 

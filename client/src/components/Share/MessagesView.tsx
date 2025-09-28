@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import type { TMessage } from 'librechat-data-provider';
+import type { TMessage } from 'maistro_v1-data-provider';
 import MultiMessage from './MultiMessage';
 import { useLocalize } from '~/hooks';
 

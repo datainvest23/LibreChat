@@ -1,9 +1,9 @@
 const fs = require('fs');
 const path = require('path');
 const axios = require('axios');
-const { logger } = require('@librechat/data-schemas');
-const { EModelEndpoint } = require('librechat-data-provider');
-const { generateShortLivedToken } = require('@librechat/api');
+const { logger } = require('@maistro_v1/data-schemas');
+const { EModelEndpoint } = require('maistro_v1-data-provider');
+const { generateShortLivedToken } = require('@maistro_v1/api');
 const { getBufferMetadata } = require('~/server/utils');
 const paths = require('~/config/paths');
 

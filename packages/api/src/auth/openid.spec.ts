@@ -1,10 +1,10 @@
-import { ErrorTypes } from 'librechat-data-provider';
-import { logger } from '@librechat/data-schemas';
-import type { IUser, UserMethods } from '@librechat/data-schemas';
+import { ErrorTypes } from 'maistro_v1-data-provider';
+import { logger } from '@maistro_v1/data-schemas';
+import type { IUser, UserMethods } from '@maistro_v1/data-schemas';
 import { findOpenIDUser } from './openid';
 
-jest.mock('@librechat/data-schemas', () => ({
-  ...jest.requireActual('@librechat/data-schemas'),
+jest.mock('@maistro_v1/data-schemas', () => ({
+  ...jest.requireActual('@maistro_v1/data-schemas'),
   logger: {
     warn: jest.fn(),
     info: jest.fn(),

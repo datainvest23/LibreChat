@@ -1,13 +1,13 @@
 const mongoose = require('mongoose');
 const { MongoMemoryServer } = require('mongodb-memory-server');
-const { checkAccess, generateCheckAccess } = require('@librechat/api');
-const { PermissionTypes, Permissions } = require('librechat-data-provider');
+const { checkAccess, generateCheckAccess } = require('@maistro_v1/api');
+const { PermissionTypes, Permissions } = require('maistro_v1-data-provider');
 const { getRoleByName } = require('~/models/Role');
 const { Role } = require('~/db/models');
 
-// Mock the logger from @librechat/data-schemas
-jest.mock('@librechat/data-schemas', () => ({
-  ...jest.requireActual('@librechat/data-schemas'),
+// Mock the logger from @maistro_v1/data-schemas
+jest.mock('@maistro_v1/data-schemas', () => ({
+  ...jest.requireActual('@maistro_v1/data-schemas'),
   logger: {
     warn: jest.fn(),
     error: jest.fn(),

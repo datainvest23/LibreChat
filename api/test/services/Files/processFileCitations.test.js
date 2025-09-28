@@ -1,4 +1,4 @@
-const { Tools } = require('librechat-data-provider');
+const { Tools } = require('maistro_v1-data-provider');
 const {
   processFileCitations,
   applyCitationLimits,
@@ -16,7 +16,7 @@ jest.mock('~/models/Role', () => ({
   getRoleByName: jest.fn(),
 }));
 
-jest.mock('@librechat/api', () => ({
+jest.mock('@maistro_v1/api', () => ({
   checkAccess: jest.fn().mockResolvedValue(true),
 }));
 

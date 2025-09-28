@@ -1,5 +1,5 @@
 import { Schema } from 'mongoose';
-import { SystemRoles } from 'librechat-data-provider';
+import { SystemRoles } from 'maistro_v1-data-provider';
 import { IUser } from '~/types';
 
 // Session sub-schema

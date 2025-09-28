@@ -1,8 +1,8 @@
 import { getTransactionsConfig, getBalanceConfig } from './config';
-import { logger } from '@librechat/data-schemas';
-import { FileSources } from 'librechat-data-provider';
+import { logger } from '@maistro_v1/data-schemas';
+import { FileSources } from 'maistro_v1-data-provider';
 import type { AppConfig } from '~/types';
-import type { TCustomConfig } from 'librechat-data-provider';
+import type { TCustomConfig } from 'maistro_v1-data-provider';
 
 // Helper function to create a minimal AppConfig for testing
 const createTestAppConfig = (overrides: Partial<AppConfig> = {}): AppConfig => {
@@ -32,7 +32,7 @@ const createTestAppConfig = (overrides: Partial<AppConfig> = {}): AppConfig => {
   };
 };
 
-jest.mock('@librechat/data-schemas', () => ({
+jest.mock('@maistro_v1/data-schemas', () => ({
   logger: {
     warn: jest.fn(),
   },

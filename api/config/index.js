@@ -1,6 +1,6 @@
 const { EventSource } = require('eventsource');
-const { Time } = require('librechat-data-provider');
-const { MCPManager, FlowStateManager, OAuthReconnectionManager } = require('@librechat/api');
+const { Time } = require('maistro_v1-data-provider');
+const { MCPManager, FlowStateManager, OAuthReconnectionManager } = require('@maistro_v1/api');
 const logger = require('./winston');
 
 global.EventSource = EventSource;

@@ -1,7 +1,7 @@
 import { PlusCircle } from 'lucide-react';
-import { TooltipAnchor } from '@librechat/client';
-import { isAssistantsEndpoint } from 'librechat-data-provider';
-import type { TConversation } from 'librechat-data-provider';
+import { TooltipAnchor } from '@maistro_v1/client';
+import { isAssistantsEndpoint } from 'maistro_v1-data-provider';
+import type { TConversation } from 'maistro_v1-data-provider';
 import { useChatContext, useAddedChatContext } from '~/Providers';
 import { mainTextareaId } from '~/common';
 import { useLocalize } from '~/hooks';

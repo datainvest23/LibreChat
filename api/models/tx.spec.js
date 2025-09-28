@@ -1,4 +1,4 @@
-const { EModelEndpoint } = require('librechat-data-provider');
+const { EModelEndpoint } = require('maistro_v1-data-provider');
 const {
   defaultRate,
   tokenValues,
